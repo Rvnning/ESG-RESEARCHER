@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-11-30 ESG 및 규제 동향
+
+### 1. [농어촌 상생·취약계층 지원까지…ESG 가치 키워간다 - 중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uV202Z0JBUWhxUS1XNE9jckJFLVhrQ25Nb2ZmVWpRZ2IxcmRKT1lwTU54bEw1S2J4aUwxZFljV2pxNDRYeG1rSTV2aHpHcXZ1YW82U01n?oc=5)
+- **발행일:** Sun, 29 Nov 2026 15:01:00 GMT
+- **요약:** 농어촌 상생·취약계층 지원까지…ESG 가치 키워간다중앙일보
+
+### 2. [[사설] 2035년 탄소중립 제주…국비 지원이 성패 ‘관건’ - 제주일보](https://news.google.com/rss/articles/CBMibEFVX3lxTFBKUFVoRkxybkxldnRvNTg1SkY3alRyams2eDQwTm9EcHQxc3hla1FfLW1vX3FWYjY0YkVXTWRBOGFtU3NRN3FMUlFIVmNfQjctVWotSUltcVMwTlBGNlpHdmlLa1FCTTZfY3h0aA?oc=5)
+- **발행일:** Sun, 29 Nov 2026 05:33:56 GMT
+- **요약:** [사설] 2035년 탄소중립 제주…국비 지원이 성패 ‘관건’제주일보
+
+### 3. [[제6회 인천일보 ESG경영 대상 수상자] 친환경·상생 경영 빛난 '우리 동네' ESG 주역 12곳 - 인천일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE5GMFFQNmoyYXdPWVRQNlU3d3VsWFlSSzhvSjhRNmZlVDhzLU5oUkpiRnFOeFBrbVhuQWs4UlBicVRTMEtRcXRNdHRwVlNuVzhLbHVrSnJjQW5aWWN0elcyVmZ0X0ZhUl9NWFp4aHZSZXY?oc=5)
+- **발행일:** Sun, 29 Nov 2026 08:21:00 GMT
+- **요약:** [제6회 인천일보 ESG경영 대상 수상자] 친환경·상생 경영 빛난 '우리 동네' ESG 주역 12곳인천일보
+
+### 4. [[ESG칼럼] 기술패권의 시대, 첨단 기술기업의 지배구조는? - 전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4a2o0ci1Tek1yQXFyazFMR3FtQjBQUWpWYThfXzM1UGtJUkU3ZUNMenhZVEZFVjlNWDFoQ25fRWZEWmUxMzdwOTBydmFnZw?oc=5)
+- **발행일:** Sun, 29 Nov 2026 07:00:00 GMT
+- **요약:** [ESG칼럼] 기술패권의 시대, 첨단 기술기업의 지배구조는?전자신문
+
+### 5. [춘천시 탄소중립지원센터, 탄소중립 시민위원회 2026년 제2회 정기회의 개최 - 강원일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWDhzOXB1Yk9heG9HaEZUWkc5eDMtQ2xLTGVWOGcwMVJoVXMxcFhuUUw3X29DWGh0cGJPdFNWNVJrSkM3b003TTZtV01RUTI5X0xIcndCSnUwQnc?oc=5)
+- **발행일:** Sun, 29 Nov 2026 04:58:17 GMT
+- **요약:** 춘천시 탄소중립지원센터, 탄소중립 시민위원회 2026년 제2회 정기회의 개최강원일보
+
+---
+
 ## 📅 2026-11-29 ESG 및 규제 동향
 
 ### 1. [한국부동산원, 민관 협력으로 건설 현장 탄소중립 실현 앞장 - 건설이코노미뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhVTdVaUJkdFk3U1VNMVplaHJhQXp2M09uRFFOWW5oVm5UWHV2YXlWRjB0aXpKbW1BMDgwWGJiSmd4Z3lEQnJRclFOV3NZaHdaUTN5YVF5WFJCQl9aLU1aQjRZZmEtQQ?oc=5)
