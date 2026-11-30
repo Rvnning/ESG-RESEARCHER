@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-01 ESG 및 규제 동향
+
+### 1. [인천항만공사, ESG 경영성과 공개…친환경·스마트항만 강화 - 해사신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE44OUhGdWJhMzJmS1NtY0VzOHJYbVdCSjZIaHZ4R3h1ZGVmOF83MDZOeHBsaE9ha3lnbGk3SVFPQng0ZHJWV1FJSzJkdFpzdTlTQjFkUXdpMUxXcy1GUEZtUHNTbkJJODcwY3Uw?oc=5)
+- **발행일:** Mon, 30 Nov 2026 05:05:10 GMT
+- **요약:** 인천항만공사, ESG 경영성과 공개…친환경·스마트항만 강화해사신문
+
+### 2. [ESG 법정공시 골든타임…산단공·대한상의·KTL, 실무 전략 논의 - 에너지경제신문](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRms2NTc2Z3ItS3hvXzF5cGo3M2I5a3FFcHRmVmZBZDVGelN6WkVvS2drSTZwNmtUXzBsbG5kdWZkODFpYWp3Y09fbUdfSnFubzJEOXc4YWNpeFE?oc=5)
+- **발행일:** Mon, 30 Nov 2026 15:13:00 GMT
+- **요약:** ESG 법정공시 골든타임…산단공·대한상의·KTL, 실무 전략 논의에너지경제신문
+
+### 3. [현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다 - 경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vb0lUdHlZRkkxdnEwcVBBV2pzSUpGdk1uYjA5QzlwX2ZsVEswakpScGd4V0c2clhJNkpHRWF4VXdSbDAtZGtZZUI3WXlPT2xWTjhzVEM5U1VyQdIBX0FVX3lxTE94aXBTTHBqYlVVQTFoeUxNN3E1Vmd3c0dUdFoxeFJ2U2pLWnppWXp1ZzhMOC00NGxoZElUSWdSVkZvUmQ3SjNJT0dubkJ5MllycExzcFNfNjdjb3BUVzg4?oc=5)
+- **발행일:** Mon, 30 Nov 2026 06:40:00 GMT
+- **요약:** 현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다경향신문
+
+### 4. [중진공, 탄소중립 성과공유회 실시 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZG5qUWN3X1FzT09hYnJveUtRcXNpUElBZkJ0d0JLcU84WTZuQVRDUkVlVDFTdVUtZ1VWQW0zUWZvNTFqVC12WFR2NGhnMjB6M3dLcVprdE0yUDBRWm45OGtwR3E?oc=5)
+- **발행일:** Mon, 30 Nov 2026 07:17:05 GMT
+- **요약:** 중진공, 탄소중립 성과공유회 실시매일일보
+
+### 5. [전북도, 기후위기대응위원회 첫 회의…탄소중립 이행상황 점검 - 호남타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTFBNQ25vWVJ0TWxzTV9tbFJGTHo2NHZCdzlweU1JQ294NE1obWVTa2lfanVFd1B3S1R5N2RUS0pobTUzOGsxWUtTeF9LTTI3WDM0YmxOZG90amVoMGwtNHVydXpDNHIzeDVWcmtaag?oc=5)
+- **발행일:** Mon, 30 Nov 2026 14:14:32 GMT
+- **요약:** 전북도, 기후위기대응위원회 첫 회의…탄소중립 이행상황 점검호남타임즈
+
+---
+
 ## 📅 2026-11-30 ESG 및 규제 동향
 
 ### 1. [농어촌 상생·취약계층 지원까지…ESG 가치 키워간다 - 중앙일보](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uV202Z0JBUWhxUS1XNE9jckJFLVhrQ25Nb2ZmVWpRZ2IxcmRKT1lwTU54bEw1S2J4aUwxZFljV2pxNDRYeG1rSTV2aHpHcXZ1YW82U01n?oc=5)
