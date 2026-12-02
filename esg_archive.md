@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-02 ESG 및 규제 동향
+
+### 1. [지역 아동과 함께 숲에서 배우고 실천하는 탄소중립 - 데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iUElybml2UGtiR05vLXp2T2thMTN4cDBNbWtDOTVHdkFrbGd1SFlJd1pWQ1VSRXR2WE9wR28zdmNVVnNVX2RUc1U1YktzT3BaTDh3cEhScVZmZG1zWk1BQ0tabXRpdw?oc=5)
+- **발행일:** Wed, 02 Dec 2026 01:01:02 GMT
+- **요약:** 지역 아동과 함께 숲에서 배우고 실천하는 탄소중립데일리대구경북뉴스
+
+### 2. [서울연구원, 'ESG 경영가치 확산 종합포럼' - 연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Ml8wck5fTmxFZmhja1FJSXhjVUExejB1SUtyQzdjcmxJVkprSlFhb05GdExTcVkzbldVY3lmMTZtUGN5RmVQY2QwS1JtUUN2Q2xYckl3djBOOHVtYVYxctIBYEFVX3lxTFA2Ml8wck5fTmxFZmhja1FJSXhjVUExejB1SUtyQzdjcmxJVkprSlFhb05GdExTcVkzbldVY3lmMTZtUGN5RmVQY2QwS1JtUUN2Q2xYckl3djBOOHVtYVYxcg?oc=5)
+- **발행일:** Tue, 01 Dec 2026 21:00:08 GMT
+- **요약:** 서울연구원, 'ESG 경영가치 확산 종합포럼'연합뉴스
+
+### 3. [[특별 기고] 학교 온실가스 감축, 탄소중립 꽃밭으로 실현하자 - 굿모닝충청](https://news.google.com/rss/articles/CBMickFVX3lxTE0xYkRGbkVhemlTcW55RXRuTFhRYjhPNG1UT1BHQzVOcDRqUnFIMklZV3pJaXpMbmttU2RtNmxDa3VyZnZzTkdPMXlPNXJEOHg4VDlNLU9WdGRfb21KT09iQ3RTWDRLbHJoLXRpRGZ2aVJBUQ?oc=5)
+- **발행일:** Wed, 02 Dec 2026 00:05:13 GMT
+- **요약:** [특별 기고] 학교 온실가스 감축, 탄소중립 꽃밭으로 실현하자굿모닝충청
+
+### 4. [한수원·현대제철, CCUS 기술개발 맞손… 탄소중립 전환 속도 낸다 - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE9CazlPN2ptU2lsY21EbFNVN3NmdGFjRmM4LXF2cl83SzVKUGxVZXozWkJWR1JRX3R1WkhFMXd0LXhPenBPa25IVGNHNHZ0eTdRVGR1NnZSOHhEM1FCUWY4V29FR201bWE0NDQ2cWJvanVkZw?oc=5)
+- **발행일:** Wed, 02 Dec 2026 00:19:59 GMT
+- **요약:** 한수원·현대제철, CCUS 기술개발 맞손… 탄소중립 전환 속도 낸다에너지데일리
+
+### 5. [새만금개발청·전북특별자치도 RE100산단 조성 청사진 제시 - 국악타임즈](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMd1J3dUJvY2V5aEVQTlpZdkNvaFdjTUJ6T3FVUnU2aUZSS0lnY1NUUkcxbGNkQXIzNUVIYWpCeGdiYUFSWlVoNjdYSTNTUU9hTUNGR3ZiMHZWNGNxcjljLWtXNA?oc=5)
+- **발행일:** Wed, 02 Dec 2026 00:18:33 GMT
+- **요약:** 새만금개발청·전북특별자치도 RE100산단 조성 청사진 제시국악타임즈
+
+---
+
 ## 📅 2026-12-01 ESG 및 규제 동향
 
 ### 1. [인천항만공사, ESG 경영성과 공개…친환경·스마트항만 강화 - 해사신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE44OUhGdWJhMzJmS1NtY0VzOHJYbVdCSjZIaHZ4R3h1ZGVmOF83MDZOeHBsaE9ha3lnbGk3SVFPQng0ZHJWV1FJSzJkdFpzdTlTQjFkUXdpMUxXcy1GUEZtUHNTbkJJODcwY3Uw?oc=5)
