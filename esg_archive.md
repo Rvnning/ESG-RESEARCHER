@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-03 ESG 및 규제 동향
+
+### 1. [대한전선, 글로벌 ESG 역량 입증…CDP 기후변화 평가서 ‘리더십’ 등급 획득 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZ1l5UW80b2NfNFZIVnRXLTNPS05OQXdoZWFSZzdKOGpZTVlLMHktNTZkREE0QnJxR21NcjBBOXltdTlNSFRwWkRVQWdZUXk4dUR6WUlBTlpxczZrWkhGekJ0X05Jc281UkdletIBcEFVX3lxTE5wY2RYVzdHYWY1bzlhdjEycXdWb09DODZpY3VDNldTdFEwNHpGSkc3OHlmSTNpcXg1WFdUZlNBN3JUNGdGanFpYng1LXZDZDVSVDBybW9JUm1OYk1LWnJzQm1PMlQ1dnYzTk0xTTBJYTc?oc=5)
+- **발행일:** Thu, 03 Dec 2026 01:53:37 GMT
+- **요약:** 대한전선, 글로벌 ESG 역량 입증…CDP 기후변화 평가서 ‘리더십’ 등급 획득전기신문
+
+### 2. [한국환경보전원, ESG 경영성과 투명성 강화…환경·사회적 가치 창출 본격화 - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE5HcTZVZEVETmhKSFh3NENFTVBsM0Q3cGVlWDNWX3hpNHZfTUdMcDFxTFRwYlZNbWFWOVZZS3piZFV1ODM5X2xPcHpMOHhXLTc5U3BnNzhGdHE3NVVrN3RjWXZ4YktETldjd1FOM09fS3JHZw?oc=5)
+- **발행일:** Thu, 03 Dec 2026 00:52:42 GMT
+- **요약:** 한국환경보전원, ESG 경영성과 투명성 강화…환경·사회적 가치 창출 본격화에너지데일리
+
+### 3. [현대글로비스, 국내 물류기업 최초 ESG 우수기업 선정 - 물류신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zcS11aXcxTzYzSlFpVVZkYml3OXhEakxmQ1VTWmU5bFFJdGYzT3hxSlRNcmJ5R2E5MVBHamhuRlMtVnVubFdSTWYyWFRvM1FQWVJoWHZyX0hCQ0wtaWNGcVVQbzA3NktZS0xF?oc=5)
+- **발행일:** Thu, 03 Dec 2026 01:55:44 GMT
+- **요약:** 현대글로비스, 국내 물류기업 최초 ESG 우수기업 선정물류신문
+
+### 4. [HK이노엔, 한국ESG기준원 우수기업 대상 수상 - 의학신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBxeGFBeXhueGNVOFl3c3BGSldyYUNPZXFKUUQ4NkkxR0xIWW1Xd3ZyZ0Z1SEdCVXlvdG1fekgyMTIxTWEyN3JQT3owLTVxY2o2X1laUGp5UVFNWnpWYlN4QTE4a2lvMHkzQmc?oc=5)
+- **발행일:** Thu, 03 Dec 2026 01:14:00 GMT
+- **요약:** HK이노엔, 한국ESG기준원 우수기업 대상 수상의학신문
+
+### 5. [HK이노엔, 제약계 코스닥 최초 ESG ‘대상’ - 데일리메디](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nVUlnenczX3p3MHlXT2tRb25CbU1ydEtlQ1dZQjJDQ2tnRnRBTHRJSmt4djJiS09iMEdtUEdEc05MYmhERzBnRG1hYm5OYUJFSzJoVGdZMWVDV0IycFR3a0Rjcw?oc=5)
+- **발행일:** Wed, 02 Dec 2026 21:39:45 GMT
+- **요약:** HK이노엔, 제약계 코스닥 최초 ESG ‘대상’데일리메디
+
+---
+
 ## 📅 2026-12-02 ESG 및 규제 동향
 
 ### 1. [지역 아동과 함께 숲에서 배우고 실천하는 탄소중립 - 데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iUElybml2UGtiR05vLXp2T2thMTN4cDBNbWtDOTVHdkFrbGd1SFlJd1pWQ1VSRXR2WE9wR28zdmNVVnNVX2RUc1U1YktzT3BaTDh3cEhScVZmZG1zWk1BQ0tabXRpdw?oc=5)
