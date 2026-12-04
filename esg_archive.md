@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-04 ESG 및 규제 동향
+
+### 1. [일양약품, 서스틴베스트 ESG 평가서 A등급 획득 - 데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cXRCaFctTktjcm5lLTdyRnZucE5RN2FBaEhtVURCRkhMTFZ5dDBWcmJaQU9CV0dNT1ZzLUxDRnMtRHNwNGF5WTQ5aWJPamt0UTktNkp3?oc=5)
+- **발행일:** Fri, 04 Dec 2026 05:38:30 GMT
+- **요약:** 일양약품, 서스틴베스트 ESG 평가서 A등급 획득데일리팜
+
+### 2. [한성대 ESG센터-서울연구원, 2026 ESG 경영 가치확산 종합포럼 개최 - 한국대학신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlNzFmUEs2SG9EVkl2SmxqTERPWEZUSHRLM0lJbE93OEgwYlBHSHppSGh0a1lGMWpic21SazZQcDcwQTFXUHlPaUdYVmRha0hrakVBNXREZXh1d3d5T3VCVUN5MVVJQQ?oc=5)
+- **발행일:** Fri, 04 Dec 2026 08:15:41 GMT
+- **요약:** 한성대 ESG센터-서울연구원, 2026 ESG 경영 가치확산 종합포럼 개최한국대학신문
+
+### 3. [지구지킴이에코맘, 14일 ESG 컨퍼런스 개최 - 동대문 이슈](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CM1FpWTQ2azJlZnZlMGF0R19xN1Npa2NLSHpoMWRfTnVXeFZ6Um1JRk9ualI5Z2didGttaVN6RnI4N0tDMkMzWDRtdmZPZk9nd1VvWVpDNEFKanhkWFVDTzF3?oc=5)
+- **발행일:** Fri, 04 Dec 2026 09:39:00 GMT
+- **요약:** 지구지킴이에코맘, 14일 ESG 컨퍼런스 개최동대문 이슈
+
+### 4. [한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화 - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE9TRDQ2Sy00ZFN3RVBvZUtfb1VaQUZ1M2ZOdlkteXhqWjVEXzBqN1hpYWhob0V3U2NueDEtOWRlUTNSdXNMQ1l6X1lRM0ZYc1pKSXFJRnJQUnlIQTBXdDZWWnhxcjFGUTJsZkJUZFRrTF94QQ?oc=5)
+- **발행일:** Fri, 04 Dec 2026 07:09:02 GMT
+- **요약:** 한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화에너지데일리
+
+### 5. [SK오션플랜트, 국내외 ESG 평가서 우수 성과 입증 - 철강금속신문](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FRnUzYTF4d3YtNG9Za0g1NWwtSzgzOXBsV2llQXVGNVJQTWVDNFRGazA1VkVtMHVIdlBPYjdoTE1SMm1RVGs5OXJ0bWdaay1BUkdZM1RsWkdmY28wYWdGMk56TTQ3c1phMFE?oc=5)
+- **발행일:** Fri, 04 Dec 2026 00:14:33 GMT
+- **요약:** SK오션플랜트, 국내외 ESG 평가서 우수 성과 입증철강금속신문
+
+---
+
 ## 📅 2026-12-03 ESG 및 규제 동향
 
 ### 1. [대한전선, 글로벌 ESG 역량 입증…CDP 기후변화 평가서 ‘리더십’ 등급 획득 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZ1l5UW80b2NfNFZIVnRXLTNPS05OQXdoZWFSZzdKOGpZTVlLMHktNTZkREE0QnJxR21NcjBBOXltdTlNSFRwWkRVQWdZUXk4dUR6WUlBTlpxczZrWkhGekJ0X05Jc281UkdletIBcEFVX3lxTE5wY2RYVzdHYWY1bzlhdjEycXdWb09DODZpY3VDNldTdFEwNHpGSkc3OHlmSTNpcXg1WFdUZlNBN3JUNGdGanFpYng1LXZDZDVSVDBybW9JUm1OYk1LWnJzQm1PMlQ1dnYzTk0xTTBJYTc?oc=5)
