@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-06 ESG 및 규제 동향
+
+### 1. [세종대, ESG경영 연구성과 공유…지속가능경영 발전 방향 논의 - 한국NGO신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqMWFZWHJZNDlTTU8xOUw1RWZfbDNKZnA0TVB1ZVBsUENmRU5HWlZrYlN6X0c2c0JUTmYySGpDYnIyUmthX1htZWNwcGFCUkVsWjZ2RVNKd0U2bEhoNjI5YzIydTJiMm1j?oc=5)
+- **발행일:** Sat, 05 Dec 2026 08:58:29 GMT
+- **요약:** 세종대, ESG경영 연구성과 공유…지속가능경영 발전 방향 논의한국NGO신문
+
+### 2. [RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwck5rSC1nSlpsMG91T2c0WkkzMUwwNW5oQzNBT25qcFExZVBxbzJSMUxNSy01WTluaEROZjNLSXFWVW4zY0d1VE02czhWOVVvUFRSNXNR?oc=5)
+- **발행일:** Sat, 05 Dec 2026 01:08:12 GMT
+- **요약:** RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야지디넷코리아
+
+### 3. [강진군문화관광재단 ‘2026 ESG 대상’ 수상 - 호남타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTE1BS3dTM09Fb0wwTDhfSWhtdjZob2VrWmViVk1MT0NFb1R4Qjkya3VpcnpSbEV2NGNDMDcwUl96UkhPSVZaQ2Ixdk9jUk13TENra18ySW5wMG5uNU1jWVJyUHd1eENtSkItQU9sQw?oc=5)
+- **발행일:** Sat, 05 Dec 2026 14:58:00 GMT
+- **요약:** 강진군문화관광재단 ‘2026 ESG 대상’ 수상호남타임즈
+
+### 4. [강철호 동구청장 "탄소중립 실천이 일상 되는 동구 만들 것" - 뉴스1](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFY3VPeF9MMkIwRDlOaWt5Q29pYjdqY25qVkJPSE95cFg4N2N5RWRKcS04Mmd1TDJFRlpmUFUwRkVyNU1ZY2EwRzFFRlktem91Z2MtSV83WFlLNXFSQzJJ?oc=5)
+- **발행일:** Sat, 05 Dec 2026 11:23:24 GMT
+- **요약:** 강철호 동구청장 "탄소중립 실천이 일상 되는 동구 만들 것"뉴스1
+
+### 5. [[ESG경영 사례분석] 롯데웰푸드 서정호의 ‘ESG 실행력’…폐식용유 자원화·지배구조 A 회복 - 뉴스투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNmVXNS11Vnd6cF92REJHWng5a3BwQ1ljYXR1RElFZzJqT2xhRmVncEVwM3lRX0RNUW1vUGYwNjU4c3Rib2lVNXJ6ZkZPWXRVdnUxOGI5QnFIRnNYcUE?oc=5)
+- **발행일:** Sat, 05 Dec 2026 06:00:00 GMT
+- **요약:** [ESG경영 사례분석] 롯데웰푸드 서정호의 ‘ESG 실행력’…폐식용유 자원화·지배구조 A 회복뉴스투데이
+
+---
+
 ## 📅 2026-12-04 ESG 및 규제 동향
 
 ### 1. [일양약품, 서스틴베스트 ESG 평가서 A등급 획득 - 데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cXRCaFctTktjcm5lLTdyRnZucE5RN2FBaEhtVURCRkhMTFZ5dDBWcmJaQU9CV0dNT1ZzLUxDRnMtRHNwNGF5WTQ5aWJPamt0UTktNkp3?oc=5)
