@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-07 ESG 및 규제 동향
+
+### 1. ["공급망 ESG관리, 비용 아닌 수익창출 투자"…재무적가치 산정 방법론 주목 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE45WGh4TUN6VmlrbUlsY2s5WG9ZazBUOXNrWkhpTDliNGNSTjhVZVY5QXNWSWs1WFdjYkREYWZVcVNiWDlkYnZsWDZjMGEtR29vcXFldE90UkptNl9relNqVUlyQkhZQmFwQm94OQ?oc=5)
+- **발행일:** Sun, 06 Dec 2026 08:57:14 GMT
+- **요약:** "공급망 ESG관리, 비용 아닌 수익창출 투자"…재무적가치 산정 방법론 주목ESG경제
+
+### 2. [국민연금, 공공기관 ESG 1위 탈환…338개 기관 평균 1.91점 하락 - 전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZT3JwcnJleFh6dFpCWlFzNEJ3elJUTWdrMnUxRzhIcDdVd0tCcU55OXJWQi02ZnU1Um91WmVPbG95X0k1MWVKUWRzNmhhdw?oc=5)
+- **발행일:** Sun, 06 Dec 2026 05:00:00 GMT
+- **요약:** 국민연금, 공공기관 ESG 1위 탈환…338개 기관 평균 1.91점 하락전자신문
+
+### 3. [㈜더키코, ESG 경영 선포 "반려동물과 함께“ 내일 향한 잰걸음 - 글로벌이코노믹](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09yN1I5S2ZyWGtvdld3bWpWbTQwb3BZeDk5S0lKTnVRTzBEYW1JVURaRlV4RUZwZGpuYlgxLXR5ajRtc250LWQ2a1FOU081MS1aUDhqQlpiUEJ1MmZXendSay1tSzN5dklPeTlFanoxNVluWHZmcGdSbUFjaVVDaUxiNDJxTG9D?oc=5)
+- **발행일:** Sun, 06 Dec 2026 09:49:29 GMT
+- **요약:** ㈜더키코, ESG 경영 선포 "반려동물과 함께“ 내일 향한 잰걸음글로벌이코노믹
+
+### 4. [일양약품, 서스틴베스트 2026년 ESG 평가 A등급 획득 - MEDI:GATE NEWS](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tVWg4ZnFOZ1BkRW4zVlA0SnExZ1J6SkhXTmRSTlRaM2g2UnZLX09EU2dWRXR0VmxwRjhCbFF5Q05jRTItbWItRHRWOHNTX2VxTUNtNkl6SQ?oc=5)
+- **발행일:** Sat, 05 Dec 2026 23:31:17 GMT
+- **요약:** 일양약품, 서스틴베스트 2026년 ESG 평가 A등급 획득MEDI:GATE NEWS
+
+### 5. [‘행복의 나라’ 부탄 ESG 포럼, 한국서 첫 개최…내년 1월 20일 서울서 - EKW이코리아월드(동포세계신문)](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZbnZjV3hIUDc2a1NFYlJNX3F3RTVnSkY0RE42azBKY2YtQUJpMVVPby1wRUEzZEFYMmdqLURjQVFkUG5ickZ4TThQcTkwekVZYm1uNXRuWFFlUUg1Ml91el95MG01dw?oc=5)
+- **발행일:** Sun, 06 Dec 2026 13:01:56 GMT
+- **요약:** ‘행복의 나라’ 부탄 ESG 포럼, 한국서 첫 개최…내년 1월 20일 서울서EKW이코리아월드(동포세계신문)
+
+---
+
 ## 📅 2026-12-06 ESG 및 규제 동향
 
 ### 1. [세종대, ESG경영 연구성과 공유…지속가능경영 발전 방향 논의 - 한국NGO신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqMWFZWHJZNDlTTU8xOUw1RWZfbDNKZnA0TVB1ZVBsUENmRU5HWlZrYlN6X0c2c0JUTmYySGpDYnIyUmthX1htZWNwcGFCUkVsWjZ2RVNKd0U2bEhoNjI5YzIydTJiMm1j?oc=5)
