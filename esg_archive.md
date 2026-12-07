@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-08 ESG 및 규제 동향
+
+### 1. [ESG 공시 의무화법 여야 접점 찾아…연내 처리 가능성↑[김연지의 ESG 오답노트] - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQmhVTlVGWlpiU1NzRHhoS0J3aTNvejBiSXFHc2J1aDVPSURBWVFqaTVXZXFoVThVLU8yd05mcWJHMmo5bXBnQ3pXWlduQ21EbVhIbFlOR1VNS0M3bkE?oc=5)
+- **발행일:** Mon, 07 Dec 2026 06:10:02 GMT
+- **요약:** ESG 공시 의무화법 여야 접점 찾아…연내 처리 가능성↑[김연지의 ESG 오답노트]기후에너지데이터뱅크
+
+### 2. [[경기반도체 RE100의 길] 2.대만 사례 시사점 "반도체 경쟁력, 재생에너지에 달렸다" - 인천일보](https://news.google.com/rss/articles/CBMicEFVX3lxTFB1M2dsTGlXaG9CdDRBc3VON0RFaVh6OUNFVldidVJuRlNqR1FUakdMYkU0R0JUWldvRHdySmJVRVpZMTNwY1BQQnJsUkVjLUtjWWk4eUhEZkdMUkl5cEcxRU1VbTNSZ2Q4RXpJRzA1cjk?oc=5)
+- **발행일:** Mon, 07 Dec 2026 10:50:00 GMT
+- **요약:** [경기반도체 RE100의 길] 2.대만 사례 시사점 "반도체 경쟁력, 재생에너지에 달렸다"인천일보
+
+### 3. [안성시, 탄소중립 녹색성장 기본계획 이행점검 중간평가 보고회 개최 - 시사안성](https://news.google.com/rss/articles/CBMibEFVX3lxTE56VWdNeURKRTZIQ1FnNlo4S19fMnhyX2c0Wnh6SjhXenE5Sl91dXdZNE93UWhVZGlLdE1lT25jbEVlWWUwalJqOXh4M2FDMXpJUXlwcEZTX2dQV2RqX3Y3NjNXUkRyNnNMY3hUeQ?oc=5)
+- **발행일:** Mon, 07 Dec 2026 10:40:35 GMT
+- **요약:** 안성시, 탄소중립 녹색성장 기본계획 이행점검 중간평가 보고회 개최시사안성
+
+### 4. [업계 최초 탄소배출권 시장조성자 선정… "ESG 경영 강화" - 조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUZBejdRdmE4M0FjOGtkZDNkSXdSN1N5MF9YV3M0ZTBhUElYZmE0YTdrRHJ2TW9ILVZROGhxMkd4TWtBQzd2U25BZDUyV0VUX2FMc3RnM2o3Z21JRXVxanRnZjM3Q2Z5MzktNVY5WWxsUDhzOXpKWjRSS29RUm5qbFJjbzJQSC0tVHVTazBn?oc=5)
+- **발행일:** Mon, 07 Dec 2026 15:39:39 GMT
+- **요약:** 업계 최초 탄소배출권 시장조성자 선정… "ESG 경영 강화"조선일보
+
+### 5. [[ESG 칼럼] 2026년 지속가능경영보고서로 읽는 ESG 공시 흐름 다섯 가지 - 헬로티](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiOW1taXZWN3ZHVDZyQWNidmpQa2RZSnF4c0NfUEZJZWNCWUJzRGZQak5LRWlkTUIxMVpaX3JYQkRJbTRGNDJFQm9xU3FHbFFRSW9tbHBQaTA2cVJoS2xz?oc=5)
+- **발행일:** Mon, 07 Dec 2026 05:23:27 GMT
+- **요약:** [ESG 칼럼] 2026년 지속가능경영보고서로 읽는 ESG 공시 흐름 다섯 가지헬로티
+
+---
+
 ## 📅 2026-12-07 ESG 및 규제 동향
 
 ### 1. ["공급망 ESG관리, 비용 아닌 수익창출 투자"…재무적가치 산정 방법론 주목 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE45WGh4TUN6VmlrbUlsY2s5WG9ZazBUOXNrWkhpTDliNGNSTjhVZVY5QXNWSWs1WFdjYkREYWZVcVNiWDlkYnZsWDZjMGEtR29vcXFldE90UkptNl9relNqVUlyQkhZQmFwQm94OQ?oc=5)
