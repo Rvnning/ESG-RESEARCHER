@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-09 ESG 및 규제 동향
+
+### 1. [저탄소 전환·지역상생·재생E 확대…서부발전, ESG대상 품었다 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE05NWEwMVl4WnJKVmFhcXNValZlSEs4ZUhLWXRoaEh1cFgyUUlIOU9zTXk3SjVrV1VaNHJzMkxKd2tVR0s3N2pqWHNYY0tUSVkyZWYtQU5ybDdndGxrd1ZiMUluLXdOTGkxdVd0a9IBcEFVX3lxTE5iNWFVdXhMWko4WXlrWkZBeTdQYmhranZxa1o2QnhZSlZHWjFSWGZaVVRlWEpJQzFqQmU3cVRUdElCdGJYZ0tXT2t1NFB4M24tUGU5RFNTSGkyRGdjaVZsTzJubkVLc0NCM2hWVlU3bGk?oc=5)
+- **발행일:** Tue, 08 Dec 2026 07:35:08 GMT
+- **요약:** 저탄소 전환·지역상생·재생E 확대…서부발전, ESG대상 품었다전기신문
+
+### 2. [KAIST ESG 동문들 '5000만원 기부'···교육·연구 협력 확대 - 헬로디디](https://news.google.com/rss/articles/CBMiakFVX3lxTE1Hb29LNDItZGU2NUx3MF9LaXdKQmpmVjRoWGg4cHQweFVEamVYMGp4Y3hOMS1EYlBKdUR6X1hSZjFlT01RVkJvSzRDU3NBSEItUWVWSUVGZnZjQ2hnMkZuNUR1a3oyaFpLckE?oc=5)
+- **발행일:** Tue, 08 Dec 2026 08:10:00 GMT
+- **요약:** KAIST ESG 동문들 '5000만원 기부'···교육·연구 협력 확대헬로디디
+
+### 3. [[제11회 기후경영대상 심사평] 유승훈 교수 “탄소중립·녹색전환·글로벌 기후협력 노력에 감사” - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tZ3pqMG9yNEpyTC1EZWtUZzhEdHVnVmw3VFRIbXFaNGJGenAwdUJJMThuLVlmb1FCTVRHcVN4cjZrWjkzNHlqRkk2WGJqa1Uxb1BmeTlHQVpDYWdmYmc?oc=5)
+- **발행일:** Tue, 08 Dec 2026 04:10:03 GMT
+- **요약:** [제11회 기후경영대상 심사평] 유승훈 교수 “탄소중립·녹색전환·글로벌 기후협력 노력에 감사”기후에너지데이터뱅크
+
+### 4. [한국산림복지진흥원, ‘국민 체감형 복지·ESG 경영’ 본격화 - 충청뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1WVUNOR1RtdlR6RjYtaG5reG1kbzVUUWxGY05WZnVnWUxtNnNpMTlPbFloUmw2N3JQUHRqakk0cnBRdk9Sa040Q0IwdXVXdlZRcmx3ZWQwbjFXb3pzMEFNNzlOQlZPbVVfRUgw?oc=5)
+- **발행일:** Tue, 08 Dec 2026 14:19:45 GMT
+- **요약:** 한국산림복지진흥원, ‘국민 체감형 복지·ESG 경영’ 본격화충청뉴스
+
+### 5. [팜스코, 2년 연속 ESG 종합등급 A 획득 - 축산신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBncEtIaVQ1d0xOMzZKUFVNY1J2b2oyMDB2UkQ4YzlGR3duVkI2bUI3TE9oMHJEZWM2SGxZNGF4U0g0Vk1fVmt4bkp6b3d2UDZlMjB6V3lXQzY4SW9IZ0tMaWpZZUtnVlYw?oc=5)
+- **발행일:** Tue, 08 Dec 2026 12:07:25 GMT
+- **요약:** 팜스코, 2년 연속 ESG 종합등급 A 획득축산신문
+
+---
+
 ## 📅 2026-12-08 ESG 및 규제 동향
 
 ### 1. [ESG 공시 의무화법 여야 접점 찾아…연내 처리 가능성↑[김연지의 ESG 오답노트] - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQmhVTlVGWlpiU1NzRHhoS0J3aTNvejBiSXFHc2J1aDVPSURBWVFqaTVXZXFoVThVLU8yd05mcWJHMmo5bXBnQ3pXWlduQ21EbVhIbFlOR1VNS0M3bkE?oc=5)
