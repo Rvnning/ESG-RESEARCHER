@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-10 ESG 및 규제 동향
+
+### 1. [2035년 청정에너지 터미널 11선석 구축…항만 탄소중립 본격화 - 정책브리핑](https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUXF3ZU5XdjYyWUR3YXE5Z0syRHhNOW5ieU9adGZkSVkybTNoanppQzhEWkwzc3IteEJvNmVyM3IwSk40YzdQMWNsX0lKXzNiRGFieHQtQlJNUUJ1ckV5czc1SWJmSDZaV1NTNQ?oc=5)
+- **발행일:** Wed, 09 Dec 2026 14:59:16 GMT
+- **요약:** 2035년 청정에너지 터미널 11선석 구축…항만 탄소중립 본격화정책브리핑
+
+### 2. [탄소중립 항만, 국가 에너지 대전환 이끈다 - 환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fUU5QUjhxaFdCakpRbjFRTUUzLWlsVUxWUnotRkZsMTY3aU1remJ2UXFEY04xMHAydkh5QXYzRkVMRVdJd0c5ODRQY2JmLWVfLWNqVWxrQnJkLTJkZG5zSFhGaWoxZHJM?oc=5)
+- **발행일:** Wed, 09 Dec 2026 12:09:20 GMT
+- **요약:** 탄소중립 항만, 국가 에너지 대전환 이끈다환경일보
+
+### 3. [‘찾아가는 치유’에서 ‘ESG 경영’까지… 한국산림복지진흥원 - 충청뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE14MUctVVh5cmxoTi1lUUtWUURSWHh4OXJVcGd3S0dIQ3pFalVoM0FSdExsbWNyeVVGTE9tWmwzaFZrUVRTaXo4YVBUMHMtNl9pbjBLTUFZNks4ZmVhdlVVcXA3dDUxSTZiYUNr?oc=5)
+- **발행일:** Wed, 09 Dec 2026 15:06:48 GMT
+- **요약:** ‘찾아가는 치유’에서 ‘ESG 경영’까지… 한국산림복지진흥원충청뉴스
+
+### 4. [국립공원, 에너지 자립마을 확대…탄소중립·주민 에너지복지 실현 - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE5NTGZLXy1Rd0I1RDVqa2NpanNTZ3JpZk1jUThlY0NILUJwV2VxUHJENVdYTzdjSG84d3dLWDZnR3cwZU9jcUljRXBKWUpRTDk1QTVTYmJ4SWFlZlRxVnNrRHA3YW5POGw0UjMzM25HNlc1UQ?oc=5)
+- **발행일:** Wed, 09 Dec 2026 09:08:54 GMT
+- **요약:** 국립공원, 에너지 자립마을 확대…탄소중립·주민 에너지복지 실현에너지데일리
+
+### 5. [국토교통과학기술진흥원, 지역 상생으로 ESG 대상 수상 - 건설이코노미뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbGwtZjV5N1Z0b1ViRHlURnZpZTAzOG1YdmdZWlJ4RUZCb0k2UHhHZWJ2b3lkMzVFQm9STTBkSWVBRWhnWTdvUzVJSU01OS1KUUhocVZoSWNnN0dGc1BSUV9ZdWtoUQ?oc=5)
+- **발행일:** Wed, 09 Dec 2026 13:35:13 GMT
+- **요약:** 국토교통과학기술진흥원, 지역 상생으로 ESG 대상 수상건설이코노미뉴스
+
+---
+
 ## 📅 2026-12-09 ESG 및 규제 동향
 
 ### 1. [저탄소 전환·지역상생·재생E 확대…서부발전, ESG대상 품었다 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE05NWEwMVl4WnJKVmFhcXNValZlSEs4ZUhLWXRoaEh1cFgyUUlIOU9zTXk3SjVrV1VaNHJzMkxKd2tVR0s3N2pqWHNYY0tUSVkyZWYtQU5ybDdndGxrd1ZiMUluLXdOTGkxdVd0a9IBcEFVX3lxTE5iNWFVdXhMWko4WXlrWkZBeTdQYmhranZxa1o2QnhZSlZHWjFSWGZaVVRlWEpJQzFqQmU3cVRUdElCdGJYZ0tXT2t1NFB4M24tUGU5RFNTSGkyRGdjaVZsTzJubkVLc0NCM2hWVlU3bGk?oc=5)
