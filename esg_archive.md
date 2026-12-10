@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-11 ESG 및 규제 동향
+
+### 1. [첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연 - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5)
+- **발행일:** Thu, 10 Dec 2026 08:10:02 GMT
+- **요약:** 첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연기후에너지데이터뱅크
+
+### 2. [한전, ESG 최우수상 수상…AI로 위기 주민 15명 구조 - 에너지안전신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yR3dyRktuZVhqanVxcXhTN2JyckltWVNZWW9zZE9ZcDEwMEtzZTZvOXZoVHNmemRhaTBkWWs4NE9DYVFGcDhvMEFyMDRpTEhXYTRaaS14eVdLeUY2TGtua01pQXQ?oc=5)
+- **발행일:** Thu, 10 Dec 2026 15:10:00 GMT
+- **요약:** 한전, ESG 최우수상 수상…AI로 위기 주민 15명 구조에너지안전신문
+
+### 3. [중부발전, ‘2026 ESG 자원순환 어워즈’ 기후에너지환경부 장관상...10일 에너지 공기업 유일 수상 - 산경e뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QX01mUTN0dnExbTBXVTVjaENkUkZ5cU5qVlFnUU9xWk5zS2JJajZQZTU5RG1JY0dqc25EMW1uWE9BbHVpYkxqdnJCNVdZLWhtU2NfWDVTem5IUW9scWpERWp4Umh4NHM?oc=5)
+- **발행일:** Thu, 10 Dec 2026 14:28:14 GMT
+- **요약:** 중부발전, ‘2026 ESG 자원순환 어워즈’ 기후에너지환경부 장관상...10일 에너지 공기업 유일 수상산경e뉴스
+
+### 4. [(RE100 컨퍼런스)기존 RPS 태양광도 CPPA 합류...“전환 물량 따라 조달 기회 주목" - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE9JTGZtWEg0X1BGOWRlMjJPeFozZGdtWTU0ckdJaWp5WHBwWkhPNmhQR1ZTVUlEenRpSDlZNkhNcEZqV3J5dE5MbEZSNEVfSE1PRGtKWXRqbkFsdWZtZ1lxY0pxQlZsRjdyck55ZQ?oc=5)
+- **발행일:** Fri, 27 Nov 2026 08:00:00 GMT
+- **요약:** (RE100 컨퍼런스)기존 RPS 태양광도 CPPA 합류...“전환 물량 따라 조달 기회 주목"전기신문
+
+### 5. [【위클리 ESG 행사】 12월 3주차 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE5QNVQ4bFljVEphWnhiWkxycFdzdXZzaEhJYVowRnVGc1o5bTBKc2RLUnZaR3ZWOXFNTF83bGFwRmJXcGl5R2pJbU5CYWI3dlJ1cmtEUVZqTWVVcjQxSW0wNnV4dUQzZTNYblE?oc=5)
+- **발행일:** Thu, 10 Dec 2026 06:24:32 GMT
+- **요약:** 【위클리 ESG 행사】 12월 3주차임팩트온
+
+---
+
 ## 📅 2026-12-10 ESG 및 규제 동향
 
 ### 1. [2035년 청정에너지 터미널 11선석 구축…항만 탄소중립 본격화 - 정책브리핑](https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUXF3ZU5XdjYyWUR3YXE5Z0syRHhNOW5ieU9adGZkSVkybTNoanppQzhEWkwzc3IteEJvNmVyM3IwSk40YzdQMWNsX0lKXzNiRGFieHQtQlJNUUJ1ckV5czc1SWJmSDZaV1NTNQ?oc=5)
