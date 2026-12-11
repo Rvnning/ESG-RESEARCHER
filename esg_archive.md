@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-12 ESG 및 규제 동향
+
+### 1. [“에기평, ESG 가치를 경영·고유사업에 내재화했다” - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE1HcW9qLW5XdWgyOXM1cXpzcXV5MW1yTURJTmtOZjczVGF6YTQ4SVRPcmFPVk9tYXltY2s0QkVCWWRiMVIzOU15QlpGSHBMT1phSUpBblB4MG02UnlSMmJOeEhfNXp2VzctSkJCQWdkSW5UZw?oc=5)
+- **발행일:** Fri, 11 Dec 2026 07:34:05 GMT
+- **요약:** “에기평, ESG 가치를 경영·고유사업에 내재화했다”에너지데일리
+
+### 2. [고려아연, ‘한국ESG대상’ 대기업 환경부문 대상 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmekF2WWUwN19yTTQ1MlBOZGVsYUxWb2pOTW91aXhKYzBBWHB5U0RnWDlNbGt5U3JVNXhDMUdva0ZZSUlHLTZMOEhyMy1LMURTZFpKNV9FZ3dIa3F5V0xYMWRwdEQ?oc=5)
+- **발행일:** Fri, 11 Dec 2026 08:49:19 GMT
+- **요약:** 고려아연, ‘한국ESG대상’ 대기업 환경부문 대상매일일보
+
+### 3. [iM뱅크, ‘2026 한국의 경영대상’서 3년 연속 ESG경영부문 대상 영예 - 더나은미래](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xUkxpZGFQbUhGRzJlRUo4ZE1hbkRnMmZmakpIbE1vWDNRSW1uRXpCQjhGVTBkN3ozM1N1T19IZm8yRFZrNldNdXczQ1Z5Slh5TEE?oc=5)
+- **발행일:** Fri, 11 Dec 2026 11:03:00 GMT
+- **요약:** iM뱅크, ‘2026 한국의 경영대상’서 3년 연속 ESG경영부문 대상 영예더나은미래
+
+### 4. [폐기 진단장비에 새 생명을…한국로슈진단, ESG 경영 '결실' - 헬스경향](https://news.google.com/rss/articles/CBMia0FVX3lxTFBncjlBZ2ZjSVp6VU1RMGZmcE9Qc1ZnRWJuMm1Wd2ZFbkdnS0I0cXl6QUVqa3pZdmltNUdPVXBWdzhFMDNhTE1sYzdmVkhYUFRVdEZSUndYOThhajVqYjNzUTVLR3RaeXRNQnJn?oc=5)
+- **발행일:** Fri, 11 Dec 2026 11:03:48 GMT
+- **요약:** 폐기 진단장비에 새 생명을…한국로슈진단, ESG 경영 '결실'헬스경향
+
+### 5. [탄소중립이 여는 새 시장…히트펌프·해상풍력·전력망, 韓 성장동력으로 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5RZFBZeU1PWlEtc09kZkdCZDYyY2pIY0hyQWpISjZzVzhMZko1OVpjR2ZiVkJVZ041WTc4VFdBZWUwdTJZeHY4RllHWGxuQnhGdU96YVF0Y0ZFMWR5ZVZZeTU4VXNRbVhYTGZPYw?oc=5)
+- **발행일:** Fri, 11 Dec 2026 04:45:04 GMT
+- **요약:** 탄소중립이 여는 새 시장…히트펌프·해상풍력·전력망, 韓 성장동력으로ESG경제
+
+---
+
 ## 📅 2026-12-11 ESG 및 규제 동향
 
 ### 1. [첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연 - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5)
