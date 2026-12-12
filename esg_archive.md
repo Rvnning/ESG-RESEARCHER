@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-13 ESG 및 규제 동향
+
+### 1. [iM뱅크, ESG경영 대상 3년 연속 수상 - 경북신문](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FTTBDd0hwa3o4SU9kY1pqWWRLYURGWm1rQVdXYjRCWjZ3TVJJaVoxa3V5UzRSN0d1YXotOVlfN0pQa3EzeFIzZXI4WXpXbms0QTlkMmJrMTE?oc=5)
+- **발행일:** Sat, 12 Dec 2026 12:38:17 GMT
+- **요약:** iM뱅크, ESG경영 대상 3년 연속 수상경북신문
+
+### 2. [‘강원랜드’ K-ESG경영혁신대상 국회 문화체육관광위원장 표창 - 시사저널](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nVU5RYU1Nb242SWZuWGd3V0h0d09BVDBBdnMzSDJ2LXdjTHRsb29tMklodXRrTUxuWXFsNGo0aEVmS0xKUUdqajJMSnFQQmZiMzF3V014RTdhRW14YlpicW1NMFphU09xbGpLdktUc9IBc0FVX3lxTFBLanh1R2s3NDVMWUdmb3pLRTFNQUFTQ1FCLURyM2duclg1R1Nac1BUdUxoMUdjSG92bFhITWk2QjI0ZzVkMjkwU0hqVklFdjVGUnl4MTh4S1oyNExnTWluZFhLRTNkaEJ2a0plODE0NFV3Nzg?oc=5)
+- **발행일:** Sat, 12 Dec 2026 07:20:00 GMT
+- **요약:** ‘강원랜드’ K-ESG경영혁신대상 국회 문화체육관광위원장 표창시사저널
+
+### 3. [ESG위원장 겸직 정일택 금호타이어 대표, 인권경영 도마…잇단 사망에 괴롭힘·성 비위 징계 부실 의혹까지 - 뉴스필드](https://news.google.com/rss/articles/CBMixAJBVV95cUxQdlRBS2dqdWxLQjhwY1NGSzlweVJad3hJN1czdE1EcEpzVEFKZHBYTVFqbkFQMkN6aFZQdHJwQU9hbFM4VElqeGFTYldwd1JPRkh4UkR3cWo0aXUybDlBcUpXVWswekFrblNpdjBWZ1A3VlpRaE9LMXJJZ3cwQUYxRWxKVDlWV0UwNFVELTNQMUgxc0ZCQ2JQVUlDNTdOV0thZjNlMjdLTDVoSkI3US1DcHVSdWNnTWk3dXhJM3ZnMVZ5bW5wSTFHd2ZVSjRNUU5TQ1V3YzNUQmFEakp5STJ6bTJKMjVKQmtmSUFOa0pxRjlodmtUUEpOVDBGem15M1VNekJhZW5kTzdvY01VUG5uVFI4akRvQUxMTHp5VTNQTC1DcUJmaXo2cTdONGplM1RCbnVGSUtVdjd6SXRMamp5SnhPc0M?oc=5)
+- **발행일:** Sat, 12 Dec 2026 11:53:19 GMT
+- **요약:** ESG위원장 겸직 정일택 금호타이어 대표, 인권경영 도마…잇단 사망에 괴롭힘·성 비위 징계 부실 의혹까지뉴스필드
+
+### 4. [2035년 청정에너지 터미널 11선석 구축…항만 탄소중립 본격화 - 대한민국 정책브리핑](https://news.google.com/rss/articles/CBMibEFVX3lxTE1yUXF3ZU5XdjYyWUR3YXE5Z0syRHhNOW5ieU9adGZkSVkybTNoanppQzhEWkwzc3IteEJvNmVyM3IwSk40YzdQMWNsX0lKXzNiRGFieHQtQlJNUUJ1ckV5czc1SWJmSDZaV1NTNQ?oc=5)
+- **발행일:** Wed, 09 Dec 2026 14:59:16 GMT
+- **요약:** 2035년 청정에너지 터미널 11선석 구축…항만 탄소중립 본격화대한민국 정책브리핑
+
+### 5. [첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연 - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5)
+- **발행일:** Thu, 10 Dec 2026 08:10:02 GMT
+- **요약:** 첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연기후에너지데이터뱅크
+
+---
+
 ## 📅 2026-12-12 ESG 및 규제 동향
 
 ### 1. [“에기평, ESG 가치를 경영·고유사업에 내재화했다” - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE1HcW9qLW5XdWgyOXM1cXpzcXV5MW1yTURJTmtOZjczVGF6YTQ4SVRPcmFPVk9tYXltY2s0QkVCWWRiMVIzOU15QlpGSHBMT1phSUpBblB4MG02UnlSMmJOeEhfNXp2VzctSkJCQWdkSW5UZw?oc=5)
