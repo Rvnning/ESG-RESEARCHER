@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-14 ESG 및 규제 동향
+
+### 1. [ESG 공시 유예, 준비하라는 것이지 쉬라는 게 아니다 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DaWk5MFlrUkZtVkdCVklId0Q4OFQ1Qjdmc3hpRmdTWVNFeDN1TUFXSmR6cVVDNnNzcVM0bWhVWjR4THp6cXB5cTJFMmpXZlc5elllQlByeS1mT2FNUnVkTHJCRFk4S2FiWTdhRA?oc=5)
+- **발행일:** Sun, 13 Dec 2026 07:04:14 GMT
+- **요약:** ESG 공시 유예, 준비하라는 것이지 쉬라는 게 아니다ESG경제
+
+### 2. [[ESG칼럼] AI 전환과 맞물리는 ESG 공시, 어떻게 대응할 것인가 - 전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqMHl0bkZVN2gxUnk2WDVwdXh5TUxqZUFXUDZHbmdiN0w4X3UwaE1Bdy1WUF9Nd1Y4TVJfWllnZWlSLTZ4a191NFp1OTdwUQ?oc=5)
+- **발행일:** Sun, 13 Dec 2026 07:00:00 GMT
+- **요약:** [ESG칼럼] AI 전환과 맞물리는 ESG 공시, 어떻게 대응할 것인가전자신문
+
+### 3. [인천시, 어린이 탄소중립 그림 39점·청년 기후행동 영상 30여 편 무료 전시 - 자치의정브리핑](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Vb2lZZ1JzanFlVDUzVGlfSHJacVhOTTlqSVljM01kaEllcExsOE5aN2xSb1kwLTNoTVVVVm5VRzB3YlVyODlFSDdoOG92YjhqUFktT25Ja2xXc3RPYzdF?oc=5)
+- **발행일:** Sun, 13 Dec 2026 15:18:41 GMT
+- **요약:** 인천시, 어린이 탄소중립 그림 39점·청년 기후행동 영상 30여 편 무료 전시자치의정브리핑
+
+### 4. [에너지 절약이 인센티브로…강릉시, 탄소중립포인트 지급 - 강원일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZ3oxRTg1WVd3MndVY0liUTVzVl9sc3Qtd3dYNzk5QzlTS2V2QXhPZmxQZHkxcF9wd2kwN0pYX3B0WGlDVDM5QjhkYlk5cTY0VEl2ZFcwZXFzNDA?oc=5)
+- **발행일:** Sun, 13 Dec 2026 03:10:50 GMT
+- **요약:** 에너지 절약이 인센티브로…강릉시, 탄소중립포인트 지급강원일보
+
+### 5. [탄소중립 맞춤형 실천과제 설계 - 제민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zUVRpMUJDZVZKM0E3RkpibWN3V0xUc3Nqa0dqSlRFSXBreG1Ya1B0bGxvU3o2Zk42Y0ZFVERoZVNJdmZQTVZtUThmcUxUQmZKZVI1YlJUZ3Z1MmdJUVgtWlIzWWNNVWc?oc=5)
+- **발행일:** Sun, 13 Dec 2026 08:32:55 GMT
+- **요약:** 탄소중립 맞춤형 실천과제 설계제민일보
+
+---
+
 ## 📅 2026-12-13 ESG 및 규제 동향
 
 ### 1. [iM뱅크, ESG경영 대상 3년 연속 수상 - 경북신문](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FTTBDd0hwa3o4SU9kY1pqWWRLYURGWm1rQVdXYjRCWjZ3TVJJaVoxa3V5UzRSN0d1YXotOVlfN0pQa3EzeFIzZXI4WXpXbms0QTlkMmJrMTE?oc=5)
