@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-15 ESG 및 규제 동향
+
+### 1. [광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5)
+- **발행일:** Mon, 14 Dec 2026 23:57:27 GMT
+- **요약:** 광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화매일일보
+
+### 2. [탄소중립 최전선 ‘지역’… 공무원·기관·시민 ‘삼각편대’로 뛴다 - 문화일보](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01UFBGU2xER3MxOUx0dHVycG9tWHlPTG9oQUNqQ2k1SlZyY2I1eUQtNXllMzJINVltYzJyUkhSUzhneHk4Z1FaVFU3WmhVV0Fv?oc=5)
+- **발행일:** Tue, 15 Dec 2026 00:19:53 GMT
+- **요약:** 탄소중립 최전선 ‘지역’… 공무원·기관·시민 ‘삼각편대’로 뛴다문화일보
+
+### 3. [씨젠 "에코바디스 ESG평가서 글로벌 상위 12% ... 실버메달 획득" - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4RTVweDZONFBVZUxldFFaajhaTXRGX2diem1JSllLQzJxSUprTDA4bTFlSzJ0aENQUUlaTkhIaEFqUEZnMWNXRVNja2NFd2EzcmJjdFJaUnZPQQ?oc=5)
+- **발행일:** Mon, 14 Dec 2026 23:59:59 GMT
+- **요약:** 씨젠 "에코바디스 ESG평가서 글로벌 상위 12% ... 실버메달 획득"한국경제
+
+### 4. [먼저 만나는 미래, ‘제주도 탄소중립 선도마을’이 온다 - 제주의소리](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdGVVWjhxVGtKNmM4XzdSWDRMdXBzeVJ2R0dUZDBsUGZIZUZKZ3l3UmtPWW5lRTZOUnJRNGhnTnhmSEo4OFd1eVBRa2xSckpwYnZfRFhveUoydVhIcElxUEJyLTVhVThmTlVr?oc=5)
+- **발행일:** Mon, 14 Dec 2026 23:25:00 GMT
+- **요약:** 먼저 만나는 미래, ‘제주도 탄소중립 선도마을’이 온다제주의소리
+
+### 5. [부평 제조업체 72% ESG 매뉴얼 부재··· "거래처 제출 서류 막막" - 인천투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTFA2c3MtVUdZUEc3NVJpaUxkelFhZU96RHViWXp0dGprcWlwRE0tLWI2bUNJZXg4aVo2Y25MbDY3dDdGU2dWdzZnMDVOdmRCQVBkeE5MNXE4NDdMQjdRdkxFd2VFcW5MZnp0MmoxV2duWmY?oc=5)
+- **발행일:** Tue, 15 Dec 2026 00:31:42 GMT
+- **요약:** 부평 제조업체 72% ESG 매뉴얼 부재··· "거래처 제출 서류 막막"인천투데이
+
+---
+
 ## 📅 2026-12-14 ESG 및 규제 동향
 
 ### 1. [ESG 공시 유예, 준비하라는 것이지 쉬라는 게 아니다 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DaWk5MFlrUkZtVkdCVklId0Q4OFQ1Qjdmc3hpRmdTWVNFeDN1TUFXSmR6cVVDNnNzcVM0bWhVWjR4THp6cXB5cTJFMmpXZlc5elllQlByeS1mT2FNUnVkTHJCRFk4S2FiWTdhRA?oc=5)
