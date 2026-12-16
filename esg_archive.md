@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-16 ESG 및 규제 동향
+
+### 1. [상생협력재단·충북도, 중소기업 ESG 경영 지원…우수기업 금리 우대 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIQ0hYSGNyWVk4UDAzNlNJZTJyNVJTLVVzSlJha012R3ZIOTlEQkNYYlVDcC1Zdi0wRWZyTThMa09sOWpxTldiRE1iZGF3akNyV3YwWEVvYlljZnN0bUtMM2I0bno?oc=5)
+- **발행일:** Wed, 16 Dec 2026 01:18:09 GMT
+- **요약:** 상생협력재단·충북도, 중소기업 ESG 경영 지원…우수기업 금리 우대매일일보
+
+### 2. [1850억 국책사업에 '전국 군 유일 A등급'…해남군 탄소중립 대통령표창 - 전남일보|진일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE56RU1rTTlHMkxFTkpuaXdKZE92WUg1V3hDT0FiREs2bzFIeVhtaUlUQnMtSkVDNUlQb0xBakpSald1X0dmRGFOdW9xSDQ2ZnZTdjduN2NkMU9GTEliUTZwLVFrOHVjMi13X1lOcy1FZw?oc=5)
+- **발행일:** Tue, 15 Dec 2026 16:20:00 GMT
+- **요약:** 1850억 국책사업에 '전국 군 유일 A등급'…해남군 탄소중립 대통령표창전남일보|진일보
+
+### 3. [동아제약, 에코바디스 ESG 평가 ‘실버’ 획득…평가 기업 중 상위 15% - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yQlZQbWhSZVJDZE9fUlJBNW9scjQ2RUVGblplZWY0bTdMSklJOVFwN1FTd1pPRTIyX005dnl1UVU5eVRITEtOT0M2QTdaY3ZKaVBhX2VrS2EzZw?oc=5)
+- **발행일:** Tue, 15 Dec 2026 23:59:22 GMT
+- **요약:** 동아제약, 에코바디스 ESG 평가 ‘실버’ 획득…평가 기업 중 상위 15%한국경제
+
+### 4. [울산항만공사, 환경·사회·투명경영 성과로 공공ESG경영대상 수상 - 물류신문](https://news.google.com/rss/articles/CBMia0FVX3lxTE96dHlaeHVydWhSTlZzYmRZMjMzVmFYRGNGMHhPeXRwOGV6RnhGZDN5RFpCeUtyMzFmRHVScEZhSXlNSDdka3hpVjViVE5NYTlwMEFWQzJZSlZMVmtZcFVOZ0ZRQVZ4dDBHcmRr?oc=5)
+- **발행일:** Wed, 16 Dec 2026 01:17:58 GMT
+- **요약:** 울산항만공사, 환경·사회·투명경영 성과로 공공ESG경영대상 수상물류신문
+
+### 5. [【데일리 ESG 정책 브리핑】2040년 녹색산업 매출 GDP 대비 15% 목표·EU 산업가속화법 민관 대응 강화 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sc1M1Si1NZVI3MmxUaW5XdV95WVlFMGN5eVp2MkNGMnhBTVRNRDM3dXloQmhpd3FHTUlBLVRUSXNyYzF3Yno5SUtDRjAwZGRJRXBZQkhwUVJ1MF90SGRHdTlWVVRkelZPUHc?oc=5)
+- **발행일:** Wed, 16 Dec 2026 00:03:38 GMT
+- **요약:** 【데일리 ESG 정책 브리핑】2040년 녹색산업 매출 GDP 대비 15% 목표·EU 산업가속화법 민관 대응 강화임팩트온
+
+---
+
 ## 📅 2026-12-15 ESG 및 규제 동향
 
 ### 1. [광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5)
