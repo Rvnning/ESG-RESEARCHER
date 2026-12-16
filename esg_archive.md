@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-17 ESG 및 규제 동향
+
+### 1. [“K-택소노미, ESG 공시 넘어 녹색자금 확보·경영전략 수립까지 활용도↑” - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FRXZrcHdQN2VQYjZKLWNtXzhsTUZfcUZscjR3TVlCcUxxTFlRNGtzcy1GZE1ScFFVQ05leEh2YUozWlNUMDBIT1dKc0NYUDZaVXJWVTVweW1GcmJTNThyYUhCUk5GYlRZTFZLONIBcEFVX3lxTE1ZeXJKVkdDTmlkWFo3RGtGRnZMNjZLUG9vc3Nvbk1pdGg4OVlGY2U0TVQwbGNvNV9fWmpDeDd6X0tYVzlmbExIQVpTcThBVldZZTV6OHdLWWVZdDFIS2lGbFRxTlB5RG5UX1BHQXJvUVY?oc=5)
+- **발행일:** Wed, 16 Dec 2026 11:48:14 GMT
+- **요약:** “K-택소노미, ESG 공시 넘어 녹색자금 확보·경영전략 수립까지 활용도↑”전기신문
+
+### 2. [동아제약, 글로벌 ESG 평가 에코바디스 실버 획득 - 데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tTE5fSDVMUGN1VlJEckprd1kzSlZLTHAyX2dKMTFiNXBaZ3RLQ1BfODJBX3BsY1pKYW1EU25yRFVCMDl5ano5RzQ5WFl1c04y?oc=5)
+- **발행일:** Wed, 16 Dec 2026 11:47:35 GMT
+- **요약:** 동아제약, 글로벌 ESG 평가 에코바디스 실버 획득데일리팜
+
+### 3. [LNG로 바꾼다는데… 2050년 탄소중립 땐 그마저 폐쇄 우려 - 조선일보](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcnRpaU00UHBhZG5iYlBucnJub3RyQXdNcVA2SDFxNDJuRlhFNlhxVTZrZ3g5OEFjZ1dST0tNQlhGSWtsTnZnVEgtWGZRZmRlMHJ4dVhlSjF1MFRnb1hKdmd1dDhFakpkRVF1YTRTcDRvaTNyUEs1LWRqbDF4TE54UVozN2oxUFprT0xHNDY4OA?oc=5)
+- **발행일:** Wed, 16 Dec 2026 15:43:00 GMT
+- **요약:** LNG로 바꾼다는데… 2050년 탄소중립 땐 그마저 폐쇄 우려조선일보
+
+### 4. [한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 - 한국의약통신](https://news.google.com/rss/articles/CBMia0FVX3lxTE9hN0NxcXhxZDRqdzVjT0VRb2x3TjVYWkIxM2Q3MHo1cjdaQlNsTWpJRzd5aTRKRmxDZnpodC1kU0RGdktiSnpJYWRzOU5OR1dGel9BaGhhQ3AzRjV1Zk1xUGZ6ekxTOVdiMXUw?oc=5)
+- **발행일:** Wed, 16 Dec 2026 08:51:12 GMT
+- **요약:** 한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시한국의약통신
+
+### 5. [울산항만공사, ESG 성과 담은 지속가능경영보고서 발간 - 울산일보](https://news.google.com/rss/articles/CBMibkFVX3lxTE9heExjQ2VOUnJtWjdSTkN4d0FTMU9iZFlwTTVqN0pCVjlzcnJQOE1HbzE1STNwUWtvTkVIS1lKcWQ2aDVMUHdBT1lESjlyblhjQ0NzcjY4cUNJX1JoWlczelR6b2Q4THEzeFp0R1d3?oc=5)
+- **발행일:** Wed, 16 Dec 2026 15:02:42 GMT
+- **요약:** 울산항만공사, ESG 성과 담은 지속가능경영보고서 발간울산일보
+
+---
+
 ## 📅 2026-12-16 ESG 및 규제 동향
 
 ### 1. [상생협력재단·충북도, 중소기업 ESG 경영 지원…우수기업 금리 우대 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIQ0hYSGNyWVk4UDAzNlNJZTJyNVJTLVVzSlJha012R3ZIOTlEQkNYYlVDcC1Zdi0wRWZyTThMa09sOWpxTldiRE1iZGF3akNyV3YwWEVvYlljZnN0bUtMM2I0bno?oc=5)
