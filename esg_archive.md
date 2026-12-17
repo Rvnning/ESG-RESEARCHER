@@ -2,6 +2,30 @@
 
 ## 📅 2026-12-17 ESG 및 규제 동향
 
+### 1. [IBK기업은행, 6천억원 규모 'RE100 펀드' 가동 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiZFlMc2hIRXAtTFRuZ3BiNHl2VENmOTFaYWJBUmJlY0lsQy1VMEJSOGVKRi1yeGtEbks5c3BKSUtKWmo0Y0tUbGVodmdyUVhDY1JXWmtHeUJuNlHSAWBBVV95cUxQYW5IakxwMnZlUHFkZC1zb0xYbFpJcGVqRjFKRVFxNGZPM2xLVTJ1cDRtaFdBMGo4cVBkcmk4akgtazBNRnozT3NFbTVEdG9LRllfQTVycjdvNWVmX3pOaXQ?oc=5)
+- **발행일:** Thu, 17 Dec 2026 05:42:04 GMT
+- **요약:** IBK기업은행, 6천억원 규모 'RE100 펀드' 가동연합뉴스
+
+### 2. [에너지공단, 6000억원 ‘RE100 펀드’ 조성...IBK 재참여로 2.4배 확대 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE1heG5mbUNtVmRoQmt2clhvV0ZVX2tVaEc4YjBaYjVxQzRlLXNyaDZrRktnd3JfbkR1YmMwSGgzcUIxNXpYTXJackFISXV4N09UalEwV0FjYVZoUHpFellKNmRFNFZkMWh3aXBrcdIBcEFVX3lxTE9ZbmJveEV0aXRXcGNUakMyZzYwNnBrdkVZaDlFQS1TWk1GUUlKZHMzVG82VHBFemJnS0duS09hX0taVEs3dTdVYmhUdHJ0ZVgzM25XdHMxcGh6Tjg2UDg3eTZjbkRyRFZzcXoxcHViVlI?oc=5)
+- **발행일:** Thu, 17 Dec 2026 06:12:27 GMT
+- **요약:** 에너지공단, 6000억원 ‘RE100 펀드’ 조성...IBK 재참여로 2.4배 확대전기신문
+
+### 3. [한국남부발전, ESG 경영 성과로 부산광역시장상 받아 - 서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fRE5PaVoyMEJIeWUzaVBkaU0zVjh5blF1YU1hVWFlaHFTcHZiQ29ZV3JjVThJampTcEtYa0h4Tm4tRWJtQW1JNGVlTkVrVHNqcERyT0Fwc19iSlJhUk9KTHozVDE?oc=5)
+- **발행일:** Thu, 17 Dec 2026 10:12:39 GMT
+- **요약:** 한국남부발전, ESG 경영 성과로 부산광역시장상 받아서울경제TV
+
+### 4. [한국에너지공단, 6000억 규모 RE100 펀드 조성…재생에너지 투자 확대 - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE03Y05pZlk5RENhZTNvZzU1Y211NHItaGFwUENmZThvUTFNRmJCM3M0U2FteVlQMHRWU0hManhvbWcySUNVQWVEbjFDQUxLMXQ4NjNHdkp3NjZoQlpTTEh1SVI1QzhhQTREVVlGdjNTOTljZw?oc=5)
+- **발행일:** Thu, 17 Dec 2026 07:24:31 GMT
+- **요약:** 한국에너지공단, 6000억 규모 RE100 펀드 조성…재생에너지 투자 확대에너지데일리
+
+### 5. [6천억 규모 RE100 펀드 조성...태양광·풍력 ‘집중 투자’ - 에너지신문](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pblNMSVdITkFrTzNzR2FCbnJUTExab2VjSXJlUXNjdHdCQjY1c2hNX0FXSjI1ZFNublZTV1lmUVFuRGdQVHlfUWV1b3hyaEp4dEdvVjA1SDR3RnFnVXpoaVBFNERIX2VuR0VXbzRkSW8?oc=5)
+- **발행일:** Thu, 17 Dec 2026 11:32:36 GMT
+- **요약:** 6천억 규모 RE100 펀드 조성...태양광·풍력 ‘집중 투자’에너지신문
+
+---
+
+## 📅 2026-12-17 ESG 및 규제 동향
+
 ### 1. [“K-택소노미, ESG 공시 넘어 녹색자금 확보·경영전략 수립까지 활용도↑” - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FRXZrcHdQN2VQYjZKLWNtXzhsTUZfcUZscjR3TVlCcUxxTFlRNGtzcy1GZE1ScFFVQ05leEh2YUozWlNUMDBIT1dKc0NYUDZaVXJWVTVweW1GcmJTNThyYUhCUk5GYlRZTFZLONIBcEFVX3lxTE1ZeXJKVkdDTmlkWFo3RGtGRnZMNjZLUG9vc3Nvbk1pdGg4OVlGY2U0TVQwbGNvNV9fWmpDeDd6X0tYVzlmbExIQVpTcThBVldZZTV6OHdLWWVZdDFIS2lGbFRxTlB5RG5UX1BHQXJvUVY?oc=5)
 - **발행일:** Wed, 16 Dec 2026 11:48:14 GMT
 - **요약:** “K-택소노미, ESG 공시 넘어 녹색자금 확보·경영전략 수립까지 활용도↑”전기신문
