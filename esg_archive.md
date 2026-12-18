@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-18 ESG 및 규제 동향
+
+### 1. [탄소 4.8만t 줄인 중진공…박재호號 ‘ESG 2.0’ 첫 점검 - 서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE91TlREcjdRRXFsNHVpc2JONVYyclY3TEEwRERaLTFWUDh1LVNLbDhYaWhFQ0IyR0Nyd05JS040VVljdExfMXNhZm5uV2Z3WHRqVnFzNm5OLUxIRlpGNEEzc2tGbUg?oc=5)
+- **발행일:** Fri, 18 Dec 2026 04:53:49 GMT
+- **요약:** 탄소 4.8만t 줄인 중진공…박재호號 ‘ESG 2.0’ 첫 점검서울경제TV
+
+### 2. [한국지역난방공사, 제4회 한국공공ESG경영대상 수상 - 천지일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORlFzUVdITkx3blJwRzFvQlJCVmJmcmVfYkFiSlU2aklsNmZjRXhmb2tvTVdQS0ZjdGg2QTNod25rVEEzZEhnanUweWExU2Q5V2dlb1pWT2NqMmwzZEVLQUwxREN3YVNFNUE?oc=5)
+- **발행일:** Fri, 18 Dec 2026 10:23:35 GMT
+- **요약:** 한국지역난방공사, 제4회 한국공공ESG경영대상 수상천지일보
+
+### 3. [인증·컨설팅서 엔지니어링·투자실사로…글로벌 ESG 서비스 시장 재편 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE93ZGk4c01RZ19aNWhSOE1faF9BSUFWRmcwM3BrU0t5U0hsZFIwWUVhbG1XRmNrcy0tamhrbEJ1cjkybHhNY0tZWEtrOGlISk9Nb3V1S0lvVXN4cnZiRmg2bWRkaTg1VHVfSWc?oc=5)
+- **발행일:** Fri, 18 Dec 2026 05:09:34 GMT
+- **요약:** 인증·컨설팅서 엔지니어링·투자실사로…글로벌 ESG 서비스 시장 재편임팩트온
+
+### 4. [에코프로머티리얼즈, ‘RE100·탄소중립’ 속도전...포항에 2MW 규모 태양광 구축 - 경북매일](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQkZ4b1ZRNHVudzdSMUhGMEc4YUZVdHRFWTdBMHUxSFQ1UDJsT1hObHU5Q2tTRmR3MXc3QnFsZ0RFYWdBd1Jfa1J4dEs2TDBSU1ZUdjdLcWpCQQ?oc=5)
+- **발행일:** Fri, 18 Dec 2026 03:36:00 GMT
+- **요약:** 에코프로머티리얼즈, ‘RE100·탄소중립’ 속도전...포항에 2MW 규모 태양광 구축경북매일
+
+### 5. [[ESG상생캠퍼스②-르포] 전기차 라인 훑고 실무 고민 듣다… 청년들, 현대차 ESG ‘현장 감각’ 충전 - NGO저널](https://news.google.com/rss/articles/CBMib0FVX3lxTE1xY0E5LXdLdW9vdVg4MFAzSk94SFQ5WV8xbzk4amFRd2Z4Q01nOXRHVVFRUWFoRGQzNElKVjAwUjloZEJJZE1HUkREQnh4czFmMXpjUUNjaXJCcHVHUUxSQjRLN1ZkeFFubFJoLXp3Zw?oc=5)
+- **발행일:** Fri, 18 Dec 2026 07:24:47 GMT
+- **요약:** [ESG상생캠퍼스②-르포] 전기차 라인 훑고 실무 고민 듣다… 청년들, 현대차 ESG ‘현장 감각’ 충전NGO저널
+
+---
+
 ## 📅 2026-12-17 ESG 및 규제 동향
 
 ### 1. [IBK기업은행, 6천억원 규모 'RE100 펀드' 가동 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiZFlMc2hIRXAtTFRuZ3BiNHl2VENmOTFaYWJBUmJlY0lsQy1VMEJSOGVKRi1yeGtEbks5c3BKSUtKWmo0Y0tUbGVodmdyUVhDY1JXWmtHeUJuNlHSAWBBVV95cUxQYW5IakxwMnZlUHFkZC1zb0xYbFpJcGVqRjFKRVFxNGZPM2xLVTJ1cDRtaFdBMGo4cVBkcmk4akgtazBNRnozT3NFbTVEdG9LRllfQTVycjdvNWVmX3pOaXQ?oc=5)
