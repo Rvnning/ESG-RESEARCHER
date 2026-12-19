@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-19 ESG 및 규제 동향
+
+### 1. [[기자의 눈] 보수정당은 왜 ESG 공시 의무화에 동의했나 - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NWFQwSllUWGZvVE1YT2VTMmVmUXpxa2NhOThtTkw0UTFhX0JhWk9Ea0dlSzgtNTVvS2d1RVdpQXBZa0dHb1M3TTA2ZWZvb2pkVFdDRjRidHBzNWlnQ0E?oc=5)
+- **발행일:** Sat, 19 Dec 2026 07:10:02 GMT
+- **요약:** [기자의 눈] 보수정당은 왜 ESG 공시 의무화에 동의했나기후에너지데이터뱅크
+
+### 2. [인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 운영 > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMHZaU3Utc3hEMEVBbzR2VHZZb29ieHV6XzU3XzJ0MVNLVDhhX3JSY0JnV3RYMmRKaDd4LVh5cGY5Zlo3QWx2cnVmVQ?oc=5)
+- **발행일:** Sat, 19 Dec 2026 05:13:51 GMT
+- **요약:** 인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 운영 > 뉴스더코리아
+
+### 3. [안양시 탄소중립시민실천단 참여 아파트 2곳, 전력 4만kWh 절감 - 의왕미디어저널](https://news.google.com/rss/articles/CBMibkFVX3lxTE5vajB5UEpiSUREMHF4LVBqQnFmaXJIS1hjbkF5RzZqMnZPRWJQNjVSVmJRNFBOU0VQdi1Lbzg2VDFjR1B3ay1JSzFCUS1rVDJ3My1kMmNlMkZYSG0zN3RwaEFYQWY0N1VJRVhPWkxB?oc=5)
+- **발행일:** Sat, 19 Dec 2026 06:45:15 GMT
+- **요약:** 안양시 탄소중립시민실천단 참여 아파트 2곳, 전력 4만kWh 절감의왕미디어저널
+
+### 4. [한중일 정부·산업계, 탄소중립·자연회복·순환경제 협력 모색 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mVGVVLUdPdllMRXV1aGt3N3RPSTJkbUE3RS1EWkExYjNvUmRaUFFZenM3WXgzLWVKRERyRDVPSDhxNnRQVi1fWS1EVUV3Qjg5TFlPbEJ3?oc=5)
+- **발행일:** Sat, 19 Dec 2026 01:10:02 GMT
+- **요약:** 한중일 정부·산업계, 탄소중립·자연회복·순환경제 협력 모색지디넷코리아
+
+### 5. [리브위드·바이탈랩·카인드프로퍼티, 스포츠·ESG 결합 오프라인 공동사업 추진 - 퍼블릭뉴스통신](https://news.google.com/rss/articles/CBMia0FVX3lxTFA4UU5naWlRUGFBU0xkOFFmbndYWHpBd3pOdFhrcmgwazZsVEFob3kyM1p4RzNnQ0NXSEZmMC1laWpSSXE2em5DdnUxZGcwbFhDTHVWTTY3eHBqOE43M3dRMEpkWmdNVktSQ1Ew?oc=5)
+- **발행일:** Sat, 19 Dec 2026 03:10:53 GMT
+- **요약:** 리브위드·바이탈랩·카인드프로퍼티, 스포츠·ESG 결합 오프라인 공동사업 추진퍼블릭뉴스통신
+
+---
+
 ## 📅 2026-12-18 ESG 및 규제 동향
 
 ### 1. [탄소 4.8만t 줄인 중진공…박재호號 ‘ESG 2.0’ 첫 점검 - 서울경제TV](https://news.google.com/rss/articles/CBMiZEFVX3lxTE91TlREcjdRRXFsNHVpc2JONVYyclY3TEEwRERaLTFWUDh1LVNLbDhYaWhFQ0IyR0Nyd05JS040VVljdExfMXNhZm5uV2Z3WHRqVnFzNm5OLUxIRlpGNEEzc2tGbUg?oc=5)
