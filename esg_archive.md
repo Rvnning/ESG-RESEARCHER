@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-20 ESG 및 규제 동향
+
+### 1. [[게시판] 김성훈 인천환경공단 이사장, ESG 경영대상 수상 - 연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFeXFVRVc3ekRfRG9zT2g0WkVwQlZXQ3FkWDdwd2VNSllXXzNIck5qd09fZUt3ZEtjYzdsbDFlVkdNLWFYbzN3UFF2NzJfSkdpTWUxX3JuODh6eWMyMGFUZtIBYEFVX3lxTFBFeXFVRVc3ekRfRG9zT2g0WkVwQlZXQ3FkWDdwd2VNSllXXzNIck5qd09fZUt3ZEtjYzdsbDFlVkdNLWFYbzN3UFF2NzJfSkdpTWUxX3JuODh6eWMyMGFUZg?oc=5)
+- **발행일:** Sun, 20 Dec 2026 01:53:28 GMT
+- **요약:** [게시판] 김성훈 인천환경공단 이사장, ESG 경영대상 수상연합뉴스
+
+### 2. [한국기후변화연구원-한국폴리텍대 춘천캠퍼스, 탄소중립 전문 인재 양성 위한 업무협약 - 강원일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LekQ3Zm5keGhtYmYyWkJTMHl3NjlxTlNrZzJHZHAxX1FrMGZ4TkZwNjB3OHM5aGE3YmJDR25aWEt4TFNRekhWTzcwX0JvV1B5RXNBRi0yOFBMYWc?oc=5)
+- **발행일:** Sun, 20 Dec 2026 04:40:41 GMT
+- **요약:** 한국기후변화연구원-한국폴리텍대 춘천캠퍼스, 탄소중립 전문 인재 양성 위한 업무협약강원일보
+
+### 3. [관악구, 주민과 만든 탄소중립 성과 에코마일리지 평가 ‘최우수구’선정 > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aWFdyeXdCMVQ3RGJjRFZuM1h6TmhKaEZsdVBZMGNaazlSWXZvRzJwQUJWYjViaHFYQWdOUTJIMVgtTWUwaWVGc05qUQ?oc=5)
+- **발행일:** Sun, 20 Dec 2026 10:59:31 GMT
+- **요약:** 관악구, 주민과 만든 탄소중립 성과 에코마일리지 평가 ‘최우수구’선정 > 뉴스더코리아
+
+### 4. [공급망 ESG부터 배달앱·골목상권까지…‘현장형 동반성장’ 전선 넓힌다 - 아시아투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE13WW9lel8yZmdmTk9KeDl1OVNxZFNobzR0OUszZ183TVNmSjRPa1dIN3BFWU5falg3Y1Zicm85N09COHNWMnVHSU0zZ1JFeGlYNkVVbGUzdzZRYnhhTHViNnEtSElQN05DUzJzZGhn?oc=5)
+- **발행일:** Sun, 20 Dec 2026 06:42:26 GMT
+- **요약:** 공급망 ESG부터 배달앱·골목상권까지…‘현장형 동반성장’ 전선 넓힌다아시아투데이
+
+### 5. [인천환경공단 김성훈 이사장, - ESG 선도기관 부문 수상 - 일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfb3E3emRjbzM4U2E5OTRpZEUtcnFWM1lyMlYxRHdHMC1MNEdDS3l5bE04MTc2cmJMYUk1ZG9MS3VqQ2JFWlc2R1FEQThJaGRhZVBXUWNUMnVCSVZXdmJBaWhrZ2xXUFhVbjVR?oc=5)
+- **발행일:** Sun, 20 Dec 2026 08:55:52 GMT
+- **요약:** 인천환경공단 김성훈 이사장, - ESG 선도기관 부문 수상일간투데이
+
+---
+
 ## 📅 2026-12-19 ESG 및 규제 동향
 
 ### 1. [[기자의 눈] 보수정당은 왜 ESG 공시 의무화에 동의했나 - 기후에너지데이터뱅크](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NWFQwSllUWGZvVE1YT2VTMmVmUXpxa2NhOThtTkw0UTFhX0JhWk9Ea0dlSzgtNTVvS2d1RVdpQXBZa0dHb1M3TTA2ZWZvb2pkVFdDRjRidHBzNWlnQ0E?oc=5)
