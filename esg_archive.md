@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-21 ESG 및 규제 동향
+
+### 1. [6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSlNrQzBuSFpjY1FRZWxDaDFJRUlwdk0xdXhKSG5HTTBBU0RqbWk0RlJJSEpuS2g0RnpRWEdPWG1fMWNVZGdiNjI2R0tLQzV0aW9OczM4T0llNUVoSE1oVlBPUm9IWmhhOXJuTQ?oc=5)
+- **발행일:** Mon, 21 Dec 2026 10:20:00 GMT
+- **요약:** 6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자ESG경제
+
+### 2. [충주 스마트그린산단, RE100 이행·제조AX 대응 전략 모색 - 에너지신문](https://news.google.com/rss/articles/CBMickFVX3lxTE1qNFBFZUtxUHBWWF9xbEdhMF9aSXN1UDItWGtNRGNPbllKTTYtOE9ibEs4RmtEYU5BS29qd19vYXV1Njd2cm00T25uMUQ0UlNCa1VHT0tKbncwOUpSeHF5VS1OaE5IYkdWeWZmYk5OTDl1QQ?oc=5)
+- **발행일:** Mon, 21 Dec 2026 09:38:16 GMT
+- **요약:** 충주 스마트그린산단, RE100 이행·제조AX 대응 전략 모색에너지신문
+
+### 3. [경북도, 기후위기 대응과 탄소중립 실현 앞장선 시군 선정 - 데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TaFl4UXBJUXJvdDluTU1Kdm1nLUtqNTNYZGs4SlpiazVGRGo3X280aTF2THVsRjFUT2RSSkU0Nm9CaWVmbklUM0lSQzZUTElwMzJwRFVtZzc0QnBYZUg3R2YzcEh2UQ?oc=5)
+- **발행일:** Mon, 21 Dec 2026 07:45:38 GMT
+- **요약:** 경북도, 기후위기 대응과 탄소중립 실현 앞장선 시군 선정데일리대구경북뉴스
+
+### 4. [대학 캠퍼스도 탄소중립 사각지대…온실가스 감축 실태 국회서 점검 - 에너지프로슈머](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XNjBjZ3JyaGlGX3duVmFZUkhYdzZ1UlBpV3lTOW5ENkstSFZUZHBya0pRejJ2SEZqeGlVRjh3QVFzdHF4TTdUcVliMU4?oc=5)
+- **발행일:** Mon, 21 Dec 2026 08:59:00 GMT
+- **요약:** 대학 캠퍼스도 탄소중립 사각지대…온실가스 감축 실태 국회서 점검에너지프로슈머
+
+### 5. [아산시시설관리공단, 18일 한국공공ESG학회 주관 공공ESG 대상 수상 - 충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdmgzS0E5X0oxbTVrYV8zNE9mQVU4YTBiSUhEY1RaYVd1WG9kTkljb2ZaMVByMDBJdHYyMzZFVlNpLXczTHhWWUxQVVVacXJnbzFpZXJHa1FKb1hjWWhiN3V5V2R6QVpxWFNMMA?oc=5)
+- **발행일:** Mon, 21 Dec 2026 11:16:17 GMT
+- **요약:** 아산시시설관리공단, 18일 한국공공ESG학회 주관 공공ESG 대상 수상충청뉴스
+
+---
+
 ## 📅 2026-12-20 ESG 및 규제 동향
 
 ### 1. [[게시판] 김성훈 인천환경공단 이사장, ESG 경영대상 수상 - 연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFeXFVRVc3ekRfRG9zT2g0WkVwQlZXQ3FkWDdwd2VNSllXXzNIck5qd09fZUt3ZEtjYzdsbDFlVkdNLWFYbzN3UFF2NzJfSkdpTWUxX3JuODh6eWMyMGFUZtIBYEFVX3lxTFBFeXFVRVc3ekRfRG9zT2g0WkVwQlZXQ3FkWDdwd2VNSllXXzNIck5qd09fZUt3ZEtjYzdsbDFlVkdNLWFYbzN3UFF2NzJfSkdpTWUxX3JuODh6eWMyMGFUZg?oc=5)
