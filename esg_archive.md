@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-22 ESG 및 규제 동향
+
+### 1. [“‘대학 탄소중립 이행관리제’ 필요하다” - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTFBBZEdRWnpxTGJoU0Zhbjk1bEtZNFF5UVE3dERSWXB3aGdadG9udXRLNmpHVzAzcEFZejBjUzAtaF95bmFyNDZjSFRMdmtwSHlfVzNIal9rX0phUkFyanFJdFZ5eWVzRkdKeDNrZzJHSUVqZw?oc=5)
+- **발행일:** Tue, 22 Dec 2026 08:13:34 GMT
+- **요약:** “‘대학 탄소중립 이행관리제’ 필요하다”에너지데일리
+
+### 2. [한전KDN, 서스틴베스트 4년 연속 ‘최고등급’…ESG경영 실천 공로 - 에너지플랫폼뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGQ2TTVFd3pUYTZveVJDbFQ4cmppbGJ2SnQyUTV4T29YUmFFemdFNFBxR2ZaczgyX05rMzZEQ0tyWmZocVM0SEJhQlhYa21YV0doZ0Z0OWNtbkZjbDJldXNNV0dxRUdmMUdmdEdn0gFwQVVfeXFMTnFiNGhqbm1TbHFUUGdHNU5SNkIya1lQNU1NLVFmRVQzenBBWWxiUmNoaVZUUWxBZHpVQW5SeTZQdFVDbzlVWUd0NXNEaGZFcU91c215QTFseUlWcEFZNVBNWGRoSmVvMjZYOW9YYjlSaw?oc=5)
+- **발행일:** Tue, 22 Dec 2026 11:13:16 GMT
+- **요약:** 한전KDN, 서스틴베스트 4년 연속 ‘최고등급’…ESG경영 실천 공로에너지플랫폼뉴스
+
+### 3. [기후금융 전도사 카니의 변심…탄소중립에 경제성 앞세우기 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wSEExRUppVHFQNDl4RDRURWhVTC1uRlpoUE5GejR0YzU3YnoxOTFtN3VENVNuNTBMQi1zcmx2U0xNRHg0RkRNU0t6Um1jQmI2WGRnR0pIcVFOSkVaVGtmcURZbHI5X1hYRnJ3RA?oc=5)
+- **발행일:** Tue, 22 Dec 2026 05:45:10 GMT
+- **요약:** 기후금융 전도사 카니의 변심…탄소중립에 경제성 앞세우기ESG경제
+
+### 4. [한전KDN, ESG 4년 연속 최고등급…달라진 건 환경 - 에너지안전신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NMXBrXzRhR0EtLThGV3YxOVlxWTFLWkV3THpMTjc4aTBWSlJOS2FlWU9xTmJwMWRzM09FTi1uLWhfTmR4aUFYVGtuUnE1TkRxT19MbldGSGQ4NEpMNjc1VWl3X2k?oc=5)
+- **발행일:** Tue, 22 Dec 2026 09:06:48 GMT
+- **요약:** 한전KDN, ESG 4년 연속 최고등급…달라진 건 환경에너지안전신문
+
+### 5. [‘2027 대한민국 ESG 지속가능경영대상’ 공모 시작 - 환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE90TjNibVBKdHlraVNUaGF6dWMwNEZGTm9ZVlhYQ21zUjEtMFFBTUI0UlB1SFFFSjhlbUJWNGZoVzN2ZWU4Tl9pWnJBTkMtdkNZbEJQLThvS3NpZlFQV1VpZVVnblEtcDFP?oc=5)
+- **발행일:** Tue, 22 Dec 2026 04:43:00 GMT
+- **요약:** ‘2027 대한민국 ESG 지속가능경영대상’ 공모 시작환경일보
+
+---
+
 ## 📅 2026-12-21 ESG 및 규제 동향
 
 ### 1. [6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자 - ESG경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSlNrQzBuSFpjY1FRZWxDaDFJRUlwdk0xdXhKSG5HTTBBU0RqbWk0RlJJSEpuS2g0RnpRWEdPWG1fMWNVZGdiNjI2R0tLQzV0aW9OczM4T0llNUVoSE1oVlBPUm9IWmhhOXJuTQ?oc=5)
