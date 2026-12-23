@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-23 ESG 및 규제 동향
+
+### 1. [경북도, 생활 속 기후행동으로 탄소중립 실현 나서 - 환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2ODRqTmZDVjVKbWhPVzFLdThVYUQtTEhfaFo4UjRPMGYtd29HUmxfNlozd2FZNXRzd0xIVU4wRDdqeFdOaGpKTW1obFc2RDBIekM4WWtGQmJNbFN6NlliU1ROU3Zscm5P?oc=5)
+- **발행일:** Wed, 23 Dec 2026 07:27:41 GMT
+- **요약:** 경북도, 생활 속 기후행동으로 탄소중립 실현 나서환경일보
+
+### 2. [서울에너지공사, 에너지기부라이딩으로 탄소중립·나눔 실천 - 전기신문](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGVvNTlnNGotVnozRnBDNE9oQkxnUkJ6OXk5M0c1cEdSVlJRaC1jUjRyUFRRRzFPSk1HV2o5QWZFLU5xWHdTYlV5RmV3Q1YzbDJuRURoM2JuM25hcFY5WWQ1OXlUbnFuUjdvQ9IBcEFVX3lxTE92MDNabk0xTWQtbXNsU2JiMDVhdGZQOEdCcUIwdS1qcUQzYUdEWnNub3lXVTFZTnVId0dVS2x2VmgxYzdidDhHTktEeGFUdmhsX1Zoei1fc1duQ1VlVFdrVk5Ob0ZQbndvdUtIcWFTYjY?oc=5)
+- **발행일:** Wed, 23 Dec 2026 07:17:04 GMT
+- **요약:** 서울에너지공사, 에너지기부라이딩으로 탄소중립·나눔 실천전기신문
+
+### 3. [K-GX의 성패, ‘ESG 공동체’에 달렸다 - 경북매일](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcWpfTlU3bUo1RjM3alRfbC1BbUdIcVRXN2Jfc0tSREtCckEwbm01b2phWUhzMm80VWVrZnZhTWdxT013NDRQSkRzajlIN3BfaVByYUdiS216UQ?oc=5)
+- **발행일:** Wed, 23 Dec 2026 09:07:00 GMT
+- **요약:** K-GX의 성패, ‘ESG 공동체’에 달렸다경북매일
+
+### 4. [안산환경재단 탄소중립지원센터 KZ정밀 ESG 교육 지원 - 안산뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1xLS1SRmVYLVNqbWdNODlyTjZpMXJ2Z0lONWJ4dHJYa3YxTlkzM0VET1lMT2JTVHk3QkdReG5DN2lOamgzNkkwM1BTZGl5eUVBRVI1TDU5WHotRUNIZmo4TXhQWnRPYnBXUUJVRw?oc=5)
+- **발행일:** Wed, 23 Dec 2026 06:04:29 GMT
+- **요약:** 안산환경재단 탄소중립지원센터 KZ정밀 ESG 교육 지원안산뉴스
+
+### 5. [[포토뉴스]춘천시 탄소중립지원센터, 22일 춘천시 시정유공 표창패 수상 - 강원일보](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZZGhrWTE3NTNQN05mdllPQmdPVlFWSVVKbHR6RDZiWDUtQ0kwbDd1WHdNUUVYMjA3ZmkyU2pMUlJSTV9vcHJGWTN5TVBNdE0xS3hCWDk4Y3BKcUE?oc=5)
+- **발행일:** Wed, 23 Dec 2026 07:58:02 GMT
+- **요약:** [포토뉴스]춘천시 탄소중립지원센터, 22일 춘천시 시정유공 표창패 수상강원일보
+
+---
+
 ## 📅 2026-12-22 ESG 및 규제 동향
 
 ### 1. [“‘대학 탄소중립 이행관리제’ 필요하다” - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTFBBZEdRWnpxTGJoU0Zhbjk1bEtZNFF5UVE3dERSWXB3aGdadG9udXRLNmpHVzAzcEFZejBjUzAtaF95bmFyNDZjSFRMdmtwSHlfVzNIal9rX0phUkFyanFJdFZ5eWVzRkdKeDNrZzJHSUVqZw?oc=5)
