@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-24 ESG 및 규제 동향
+
+### 1. [에너지공단, 기후위기 대응·탄소중립 실현 ‘앞장’…다각적 정책 수립 나서 - 에너지플랫폼뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5heTRod1ZOZ3p2cmhRamxVanYteHM1eXdUSDVVa0F0SnNlV19jZFYxNEFiTTg1VnpmeG02QWFMZlQ5d3U1Nkxpbl8xVkI3ZExLdmJxRmk3eUFDdl9JWmtiVUNyUmNabTJjbDl0ZW130gFwQVVfeXFMUDBvaTBXOHlYdy1qTC03d2dUWllNa2s1S1BSR1Y0emF5aE8tVUJkVmczQ1VQbXFRSUNsVkxVUEVTaUZuTHZsY09EdTRfRUJrbFhna29RNG1UaTRTOERQbjlhU3BsbVkwU3Z1TnFBRGI1ag?oc=5)
+- **발행일:** Thu, 24 Dec 2026 11:49:18 GMT
+- **요약:** 에너지공단, 기후위기 대응·탄소중립 실현 ‘앞장’…다각적 정책 수립 나서에너지플랫폼뉴스
+
+### 2. [“탄소중립 배송” 함부로 쓰면 안 된다… 영국 유통기업 4곳 광고 금지 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aN1UyRjhLaTZTMm1oTnNVUURrbXVqWFJZM3FMMHNBbWQzUm9LWGg5WlBaVHI0N0huY1pwbVZuT3BZZ3RaTmdhS3gwb0pWRHVYb3RUdEVNTm42dTFUTUVOVl9BVjFxd25iMnc?oc=5)
+- **발행일:** Thu, 24 Dec 2026 07:08:40 GMT
+- **요약:** “탄소중립 배송” 함부로 쓰면 안 된다… 영국 유통기업 4곳 광고 금지임팩트온
+
+### 3. [ESG 요구, 협력업체까지…중소기업 ‘막막’ - KBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1qRXZsYnVMMjlRWlpMVUlmTlIwRzVYdXlMcWZkd2FkaFhqY1hBUWRNYkpmQm0wOGwxeURDNTg1MHpuVTNoRURhYUNYbTdxOEg4SDhiTXhub0FkUjl4LUozYWFJWDNPM25tVDFHdnV3?oc=5)
+- **발행일:** Thu, 24 Dec 2026 12:57:00 GMT
+- **요약:** ESG 요구, 협력업체까지…중소기업 ‘막막’KBS 뉴스
+
+### 4. [호서대, 아산시 탄소중립지원센터 운영기관 재지정… 2029년까지 총 5년 운영 - 충청뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE10Q0RIZm1wXzRDQklIY2xIcHRMNHMwRmRFSWNpV3VHNmdZSE9IMHNjWFEwVkozSU5JQUdfSE1JZEh3M2R3bmlpOV9sWVhNOGlvNGlmNU5FRWdvNENNb3R3VkczUmxaMjRWY3hYcw?oc=5)
+- **발행일:** Thu, 24 Dec 2026 06:16:40 GMT
+- **요약:** 호서대, 아산시 탄소중립지원센터 운영기관 재지정… 2029년까지 총 5년 운영충청뉴스
+
+### 5. [현대엘리베이터, ESG 보고서 부문 ‘금상’ - 에너지데일리](https://news.google.com/rss/articles/CBMickFVX3lxTE5EUk1aT1YtcjdKNk5fUEw2MmM5Yng2SDdjSFkwTlNvbmRmWElxTnkzMzU0OFpkbzgxMWJJVy16bmlEaUxUNUUwbTkzaUtXTDBBaEF2eGktVGVLQ19UT3hnVGh5V1ZHVnRKbk5YUlowMkVPQQ?oc=5)
+- **발행일:** Thu, 24 Dec 2026 08:23:30 GMT
+- **요약:** 현대엘리베이터, ESG 보고서 부문 ‘금상’에너지데일리
+
+---
+
 ## 📅 2026-12-23 ESG 및 규제 동향
 
 ### 1. [경북도, 생활 속 기후행동으로 탄소중립 실현 나서 - 환경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2ODRqTmZDVjVKbWhPVzFLdThVYUQtTEhfaFo4UjRPMGYtd29HUmxfNlozd2FZNXRzd0xIVU4wRDdqeFdOaGpKTW1obFc2RDBIekM4WWtGQmJNbFN6NlliU1ROU3Zscm5P?oc=5)
