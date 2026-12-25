@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-25 ESG 및 규제 동향
+
+### 1. [상주시, 탄소중립 평가 ‘2관왕’…전국 2위·도내 최우수 - www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE83MU1malhTUjcyc3BqTjgxcHRrcU15TGwtR3JEeXY2bFlzbWdmRlRVMktiTjBXZVlnUFZjcGlNVWhmdHlIXzhMZzlaRGkxcTBzOEVOUFV0cHZCWHdKclJpeUpSTkRiaThXeFE?oc=5)
+- **발행일:** Fri, 25 Dec 2026 06:24:43 GMT
+- **요약:** 상주시, 탄소중립 평가 ‘2관왕’…전국 2위·도내 최우수www.hidomin.com
+
+### 2. [수원특례시, ‘2026 탄소중립 그린도시 실천문화 프로그램 성과공유회’ 개최 > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VMnk0aGlXZUpGTnFUN0tZa3FPcXEyU2FIb1E0NFh6VUxBTG05U2hmMlNOeXV3UHFNYXZEMlNVUnVOc2pWWDJFNkhWOA?oc=5)
+- **발행일:** Fri, 25 Dec 2026 03:39:51 GMT
+- **요약:** 수원특례시, ‘2026 탄소중립 그린도시 실천문화 프로그램 성과공유회’ 개최 > 뉴스더코리아
+
+### 3. [에너지공단, 기후변화재단·기후위기적응센터와 ‘기후위기 대응·탄소중립 실현’ 맞손 - 부산일보](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoVV8ybTNTTFFZTzlNczdjVUo4dEotUTVzOVZnQ0RKOUpBcmlDa3FzaHVhQWFXSVZ3d1RINHpFZ200QzZ3TjR5TTRyTExaSTAzQXNteE56Sm9NSER2RzMwdDA5Rnh4UEQ3alJTSkpiMW1WeHFB?oc=5)
+- **발행일:** Fri, 25 Dec 2026 09:01:10 GMT
+- **요약:** 에너지공단, 기후변화재단·기후위기적응센터와 ‘기후위기 대응·탄소중립 실현’ 맞손부산일보
+
+### 4. [광명시, ESG 민관협력 성과 한자리에…지역사회 변화 이끈 우수사례 공유했다 - G밸리타임스](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVlFrZTQzbmhQbTB0c3dmSGg1YlJ0R1N3WFp1MDRwa1FRUXBqVE91U0p4S1pIcG02QnpCSXpnQ1lRdEkyZ1pjdTVJQlM1U2todEJnMmRLSDVRNnJUNlFQMjdDZk5JWko4cDlCMXNR?oc=5)
+- **발행일:** Fri, 25 Dec 2026 02:10:00 GMT
+- **요약:** 광명시, ESG 민관협력 성과 한자리에…지역사회 변화 이끈 우수사례 공유했다G밸리타임스
+
+### 5. [루닛, MSCI ESG 등급 1년 새 'CCC'서 'AA'로 - 데일리팜](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBja2gxRkhfcG9hR05Rb0RUcUcyWm04dlNKcGVEemhPWkszR0RxQ21hdEI4UE42alpSbm9LU1duNkxqTFZQR1RxVHNtM1Q1bTZa?oc=5)
+- **발행일:** Thu, 24 Dec 2026 19:06:04 GMT
+- **요약:** 루닛, MSCI ESG 등급 1년 새 'CCC'서 'AA'로데일리팜
+
+---
+
 ## 📅 2026-12-24 ESG 및 규제 동향
 
 ### 1. [에너지공단, 기후위기 대응·탄소중립 실현 ‘앞장’…다각적 정책 수립 나서 - 에너지플랫폼뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5heTRod1ZOZ3p2cmhRamxVanYteHM1eXdUSDVVa0F0SnNlV19jZFYxNEFiTTg1VnpmeG02QWFMZlQ5d3U1Nkxpbl8xVkI3ZExLdmJxRmk3eUFDdl9JWmtiVUNyUmNabTJjbDl0ZW130gFwQVVfeXFMUDBvaTBXOHlYdy1qTC03d2dUWllNa2s1S1BSR1Y0emF5aE8tVUJkVmczQ1VQbXFRSUNsVkxVUEVTaUZuTHZsY09EdTRfRUJrbFhna29RNG1UaTRTOERQbjlhU3BsbVkwU3Z1TnFBRGI1ag?oc=5)
