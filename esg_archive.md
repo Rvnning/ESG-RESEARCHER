@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-26 ESG 및 규제 동향
+
+### 1. [여수시, 시민과 함께하는 ‘탄소중립 1.5℃ 기후행동’ 캠페인 추진 > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtLXkwMndWWEVYMkZnM0M5b2JFQzdwQjlmdG9aeE9LNGxNSW5aQjhlZkF5ZGo4WlNHVk0tSHJxLWR2ZDJmSWVTRW81UQ?oc=5)
+- **발행일:** Sat, 26 Dec 2026 05:32:37 GMT
+- **요약:** 여수시, 시민과 함께하는 ‘탄소중립 1.5℃ 기후행동’ 캠페인 추진 > 뉴스더코리아
+
+### 2. [10돌 파라다이스시티, 외형·ESG 동반 성장…다음 10년 승부수는 ‘본업 확장’ - 더구루](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NU2d0QmhQbEY4by1DcEt4MHRJM1ZuUU4zbmVRYUpDRW5uR3FsLU92Tnd4TjVjemdSeHlJc1psZ2ZVem9Cb2hWSmtuamU3cmUxc3RKRmhPQmJfN292aTljNG9XQQ?oc=5)
+- **발행일:** Fri, 25 Dec 2026 22:00:00 GMT
+- **요약:** 10돌 파라다이스시티, 외형·ESG 동반 성장…다음 10년 승부수는 ‘본업 확장’더구루
+
+### 3. [현대엘리베이터, 글로벌 ESG 보고서 평가 금상 수상 - 건설이코노미뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UUG9IZWIwRmdCSkoyUXBOVGNnRWtHTTdGZG52eTd0aG1mb2Fid3NDVU51Y1JBN0ZlVmdwSFNKZ2ptUU5CS3hIcGN4bF9US1lxVTJpaUZ3WTJPb2JnT2ZMMmpUeVFBdw?oc=5)
+- **발행일:** Sat, 26 Dec 2026 00:24:14 GMT
+- **요약:** 현대엘리베이터, 글로벌 ESG 보고서 평가 금상 수상건설이코노미뉴스
+
+### 4. [광명시, ESG 민-관 협력 성과 한자리에 - 브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPSVRRempBOVBwSURHTUNnWGE3U2hNb1hKOHgxMktubFdnczdVM25wdDlTbnZQWWdKaUVMbXdVa1BSR2xadWgyZW5xcUtPZ192QmNQbkU3TXpLZw?oc=5)
+- **발행일:** Sat, 26 Dec 2026 01:21:00 GMT
+- **요약:** 광명시, ESG 민-관 협력 성과 한자리에브릿지경제
+
+### 5. [의성군, 탄소중립 실천 평가 최우수…온실가스 감축 목표 초과 - 뉴스1](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sV09Yc1Y4cEJ5QlBMMGVSUnZDUURoTlJOTDhLMFAtOXV0S0l5ejFTV09KcWh5bHFjcnROd05NRTI0M2ZnaFg1Nzg4YUkyTkx4azhfbHBoTDdUQTdSLUNF?oc=5)
+- **발행일:** Sat, 26 Dec 2026 02:00:00 GMT
+- **요약:** 의성군, 탄소중립 실천 평가 최우수…온실가스 감축 목표 초과뉴스1
+
+---
+
 ## 📅 2026-12-25 ESG 및 규제 동향
 
 ### 1. [상주시, 탄소중립 평가 ‘2관왕’…전국 2위·도내 최우수 - www.hidomin.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE83MU1malhTUjcyc3BqTjgxcHRrcU15TGwtR3JEeXY2bFlzbWdmRlRVMktiTjBXZVlnUFZjcGlNVWhmdHlIXzhMZzlaRGkxcTBzOEVOUFV0cHZCWHdKclJpeUpSTkRiaThXeFE?oc=5)
