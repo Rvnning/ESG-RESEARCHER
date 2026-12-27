@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-27 ESG 및 규제 동향
+
+### 1. [상주시, 경상북도 탄소중립 실천 최우수상 수상 - 영남신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBJOHAxTW5ZSjEwOWsxUkFTNGlXeE43R05YMzBIT3ZZZ0dzcXc4aC1OR2ppTUhyQVliUGJmRWxkcU9oa3FuaUN0WFV2X3p2UDZ5eENBUXozcXV0aU1lMUo2SkNKeEhUX3FuS2JrcGFR?oc=5)
+- **발행일:** Sun, 27 Dec 2026 07:11:47 GMT
+- **요약:** 상주시, 경상북도 탄소중립 실천 최우수상 수상영남신문
+
+### 2. [박필순 특별시의원 “학교 태양광 확대…전남광주형 탄소중립학교 조성해야” > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JcWZOMDF2Rkx3ejVjdWxObDJVdlRYMENXT1owb1FKSzdrUDRVRDJYWlU3a3QwbDZGYzh1VGdUanIwSmJyNmhldXNjSQ?oc=5)
+- **발행일:** Sun, 27 Dec 2026 04:17:47 GMT
+- **요약:** 박필순 특별시의원 “학교 태양광 확대…전남광주형 탄소중립학교 조성해야” > 뉴스더코리아
+
+### 3. [상주시, 2026년 경북 탄소중립 실천 평가 ‘최우수상’ 수상 - 대경일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGOGxvR0JXWkZpTWY1ZXQ1ZnVtbVRQaUU3NDMzQVlaZUl0Y2lRTDA1T0ItdUxxVExlbU04RzlmMVI3aWo0WG4ydlJDQlhoaEhDaFRXenlTQm5jWWxReE0zb3MtSlVsckVQ?oc=5)
+- **발행일:** Sun, 27 Dec 2026 04:42:01 GMT
+- **요약:** 상주시, 2026년 경북 탄소중립 실천 평가 ‘최우수상’ 수상대경일보
+
+### 4. [KCC글라스, ESG 평가 4년 연속 ‘A’...사회 부문은 ‘A+’ - 비즈월드](https://news.google.com/rss/articles/CBMiakFVX3lxTE45VTB5Q05lX2hXMTJqV2pQb3J6ODN5bk9lb1pFbnE0UzFuaUVLOXFXUVdiN0pFX2xjcTBmZUZxQ1hzdURYeEV4QzE1ZDdIaTZyTWhFb3BFakkzcGNwa1hsSDF2Y3NFUGwtYmc?oc=5)
+- **발행일:** Sun, 27 Dec 2026 11:27:00 GMT
+- **요약:** KCC글라스, ESG 평가 4년 연속 ‘A’...사회 부문은 ‘A+’비즈월드
+
+### 5. [호서대, 아산시 탄소중립지원센터 운영기관 재지정 - 충청매일](https://news.google.com/rss/articles/CBMiakFVX3lxTE1vVElSNzUxSU1jZXNvQ0IxVVg4UGNUNV96NWZHZ1JUNTM4T2NWU1RzZGxTcEJETWhNa2VOOEE3bTF4Y3pyNDFnRTZ3My0yZ2pHMGRiVFB3VjMyUlIzYnBKM2o3X1EyRUZMN2c?oc=5)
+- **발행일:** Sun, 27 Dec 2026 06:20:04 GMT
+- **요약:** 호서대, 아산시 탄소중립지원센터 운영기관 재지정충청매일
+
+---
+
 ## 📅 2026-12-26 ESG 및 규제 동향
 
 ### 1. [여수시, 시민과 함께하는 ‘탄소중립 1.5℃ 기후행동’ 캠페인 추진 > 뉴스 - 더코리아](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtLXkwMndWWEVYMkZnM0M5b2JFQzdwQjlmdG9aeE9LNGxNSW5aQjhlZkF5ZGo4WlNHVk0tSHJxLWR2ZDJmSWVTRW81UQ?oc=5)
