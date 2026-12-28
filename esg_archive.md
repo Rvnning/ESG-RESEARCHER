@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-29 ESG 및 규제 동향
+
+### 1. [[게시판] 삼성전자·KT&G, ESG 지속가능경영 평가서 최고등급 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GX2lUUzFMYnE1SVF3VE5kaTZvWDJrVldqVUczdnRNZS1mOU1VNy12SzJObi1hem5lMnVlb3g2MVdLQm5LWnBtUmljNERZZW9ad044NWJLY2V3M0nSAWBBVV95cUxQT01xYWlsQXpZaE9WTks4V2hsTTJyYlNXOUVWX3Y3Z2U0X0xZRnZDM05keERIcFBKTC1NMlpPbTVfSk9nc25zR0NJZm00RUJfaVFjVnpIOWtKS3ZzemdNekI?oc=5)
+- **발행일:** Mon, 28 Dec 2026 04:51:56 GMT
+- **요약:** [게시판] 삼성전자·KTG, ESG 지속가능경영 평가서 최고등급연합뉴스
+
+### 2. [[ESG와 녹색경영] 녹색경영의 뿌리에는 배려경영이 있다 - 기호일보](https://news.google.com/rss/articles/CBMib0FVX3lxTE1YbGJ0aW1XdWVvcWQ2MmlkTWJwSEk2SUs4TGVobVFiYmlKcFc1SHdFTlluVzI4dVlFNU9JMlVscE5JREFqaFVEMklRbHF6RWlPakhQR1BXVWtvZ3F6clJaQm5jb2FGcXkxRjYzakdkVQ?oc=5)
+- **발행일:** Mon, 28 Dec 2026 07:03:10 GMT
+- **요약:** [ESG와 녹색경영] 녹색경영의 뿌리에는 배려경영이 있다기호일보
+
+### 3. [포항시, 경북도 탄소중립 실천 평가 우수상 수상 - 신아일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE9IR1YtUWpFdFlTZTFDdE9fYmdtdThUZVFiRGM5OHVmcWktUWtvMldsS0E1UXpPaDZqQzdWV0plUDAxSEJqR21LXzNEMmJSMTBsb0V0cThmU0g2NEp5QmRzMHBwWERvWGVaZXlhaUJNSG8?oc=5)
+- **발행일:** Mon, 28 Dec 2026 07:38:14 GMT
+- **요약:** 포항시, 경북도 탄소중립 실천 평가 우수상 수상신아일보
+
+### 4. [해양에서 탄소중립 해법 모색…2030년 온실가스 배출량 70% 저감 - 에너지신문](https://news.google.com/rss/articles/CBMickFVX3lxTFBWNGFYX2hxS29idDMtdDVIQWVMZkRpMDdsWDdwT3plZVQwVjNwajBDdmF4bUpWWlpmSms5bHNMYVRDRnVZYWVWU0VZZTJSd1BKMVFIOG1NVFpwTXBsTlNlckJmQ1AtdFlYSE1hNHduWnFHQQ?oc=5)
+- **발행일:** Mon, 28 Dec 2026 07:07:08 GMT
+- **요약:** 해양에서 탄소중립 해법 모색…2030년 온실가스 배출량 70% 저감에너지신문
+
+### 5. [[2027 신년기획] "기업가치 높이면 ESG평가 가점" - 매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BajhzSE9sa1dGaUhLZXBER0ZBQTdlZ2N2U0Rhb1lhWms0ZTBlMTN3SjdPS1RzY1BJWEpUQzloYTFYdU1ELWRYZ0ZtRmdKWHBxQXc?oc=5)
+- **발행일:** Mon, 28 Dec 2026 08:45:19 GMT
+- **요약:** [2027 신년기획] "기업가치 높이면 ESG평가 가점"매일경제 마켓
+
+---
+
 ## 📅 2026-12-27 ESG 및 규제 동향
 
 ### 1. [상주시, 경상북도 탄소중립 실천 최우수상 수상 - 영남신문](https://news.google.com/rss/articles/CBMibkFVX3lxTFBJOHAxTW5ZSjEwOWsxUkFTNGlXeE43R05YMzBIT3ZZZ0dzcXc4aC1OR2ppTUhyQVliUGJmRWxkcU9oa3FuaUN0WFV2X3p2UDZ5eENBUXozcXV0aU1lMUo2SkNKeEhUX3FuS2JrcGFR?oc=5)
