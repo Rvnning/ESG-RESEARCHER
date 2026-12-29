@@ -2,6 +2,30 @@
 
 ## 📅 2026-12-29 ESG 및 규제 동향
 
+### 1. [[경기 RE100의 길목, 시화호] 상. 청사진에 머문 산업, 태양광 8년째 '헛바퀴'…에너지 전환 '제자리' - 인천일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vY2t3Q25BYkFtVEdRNlFlV1BGU2tnVzRUX3pQZHc5Q2p3bDdYeG9CTS02X1E2RDNTWU5iekNFZmZta1kwSHBkRUJfejhPc25MbzdOWGJmeU8xY19RdVFpRzhWMWp6a2RFemkyelNzc18?oc=5)
+- **발행일:** Tue, 29 Dec 2026 12:03:52 GMT
+- **요약:** [경기 RE100의 길목, 시화호] 상. 청사진에 머문 산업, 태양광 8년째 '헛바퀴'…에너지 전환 '제자리'인천일보
+
+### 2. [김천시, 지속 가능한 농업·농촌 위한 탄소중립 실천 의지 다져 - 데일리대구경북뉴스](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GM25oa3JEelUybVVDNWc3Mm5PeE1sMGZvYjVMdTN2NkVvekZmb1d6Z2FxbVRRMmtMUl9taFV3SUVWa25rXzd4ZVRZb09TNHVoeXI4LTZxSk9vdHRHZlQxcmhzdm9jdw?oc=5)
+- **발행일:** Tue, 29 Dec 2026 07:02:47 GMT
+- **요약:** 김천시, 지속 가능한 농업·농촌 위한 탄소중립 실천 의지 다져데일리대구경북뉴스
+
+### 3. [한국표준협회, 국제표준 기반 탄소중립 검증 국내 첫 완료 - 동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaHhMR2tTckpTMEpzVTFmOWtLT2xVZU9zTXFtcHNmOFhoZlVhcWRoc0ZVUjhLSGt0b25HRmxxc28ybXNpei1obmZxVlJJSW9hYXVFVVRlY3g3X3ZSamR6MmVoTmZ0NUd0cDJCdFF0QUlsZ0ZhQWfSAWZBVV95cUxPd2h4Wjh2ZkN6bC04c09GeWk2dUVmZ1R5T2VJT3VhR0JqWEU1ZFprVG05SS1rdjg5N2pHMlBoWm5LRDFlRFJiZVFNWlpyNFkzMm1wS2pENlF5QkhoVVhHTlRUMmJvM3c?oc=5)
+- **발행일:** Tue, 29 Dec 2026 07:41:00 GMT
+- **요약:** 한국표준협회, 국제표준 기반 탄소중립 검증 국내 첫 완료동아일보
+
+### 4. [【데일리 ESG 정책 브리핑】배출권 가격안정화 제도 내년 1월 시행·지속가능항공유 2030년 혼합비율 3% 확정 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE94czNEcGxsY0liTDB6QnlhY1E2N1JTMWZ2Qk1NUmhRVHNJVWwxaDFBeXNrWUlvaW5KcUdlWVVHY1dLc1RaejN4OHBDcU5zdk9ZWW9HelgyVk1GMTNDeFoxeHdpeVQ3THY2dEE?oc=5)
+- **발행일:** Tue, 29 Dec 2026 01:05:02 GMT
+- **요약:** 【데일리 ESG 정책 브리핑】배출권 가격안정화 제도 내년 1월 시행·지속가능항공유 2030년 혼합비율 3% 확정임팩트온
+
+### 5. [재활용 거점부터 폐목재 목공까지… 은평구 탄소중립 성과공유회 - 은평시민신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vM1g2MXROcGZ1Nlo1SS1nUkJBamdQVW53ZVlrMk1TRXpRZEpLWXVBT0o3LVBmRTVMaVhsVGJyaGQ5R2pocVhkZlBPVkVVU2VESGhzZjVhN3E4RDhnQkpaOFU0eHd1VHM?oc=5)
+- **발행일:** Tue, 29 Dec 2026 08:36:35 GMT
+- **요약:** 재활용 거점부터 폐목재 목공까지… 은평구 탄소중립 성과공유회은평시민신문
+
+---
+
+## 📅 2026-12-29 ESG 및 규제 동향
+
 ### 1. [[게시판] 삼성전자·KT&G, ESG 지속가능경영 평가서 최고등급 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GX2lUUzFMYnE1SVF3VE5kaTZvWDJrVldqVUczdnRNZS1mOU1VNy12SzJObi1hem5lMnVlb3g2MVdLQm5LWnBtUmljNERZZW9ad044NWJLY2V3M0nSAWBBVV95cUxQT01xYWlsQXpZaE9WTks4V2hsTTJyYlNXOUVWX3Y3Z2U0X0xZRnZDM05keERIcFBKTC1NMlpPbTVfSk9nc25zR0NJZm00RUJfaVFjVnpIOWtKS3ZzemdNekI?oc=5)
 - **발행일:** Mon, 28 Dec 2026 04:51:56 GMT
 - **요약:** [게시판] 삼성전자·KTG, ESG 지속가능경영 평가서 최고등급연합뉴스
