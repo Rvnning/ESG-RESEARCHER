@@ -1,5 +1,29 @@
 # 🌱 ESG 및 규제 일일 아카이브
 
+## 📅 2026-12-31 ESG 및 규제 동향
+
+### 1. [두나무, 올해 임직원 ESG 캠페인으로 온실가스 4.9톤 감축 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pZjFBUWpWS3FOTlM5SVE4TkQ0Z25HN1ZraWFsXzEyaU9Qb3lWWFdLa3FsbmV2b1hsRWljbldjcW5SYnAxd1lGaVB4SmZLUW9PMzlqZjBEWjZKckXSAWBBVV95cUxNemc1S3lFV295Q2pHaGRmc2E0azJ6T0hCek96YUpBaU0wU3FqVGtrV1VWVjVVRTFLdVFEM3h3cm5PdlhUUVJZUjktMGMtYjh3NHVxWEp6emdfZ2trbkhxMUg?oc=5)
+- **발행일:** Thu, 31 Dec 2026 00:55:09 GMT
+- **요약:** 두나무, 올해 임직원 ESG 캠페인으로 온실가스 4.9톤 감축연합뉴스
+
+### 2. [성남시, '2026 대한민국환경ESG공헌대상'서 탄소중립시민실천 단체상 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WX1lXdHVtTlFoTjBBZ0FSTFJ4YzZKdWVRWEtwVU0xdmRrN2x3ZEp3emJELUpOVnRsa1BTX2ljanR2MXFMRDNTdEtrdWJUalVTZVRCSzhkTktWVEQ2bjNvdGNaNGI?oc=5)
+- **발행일:** Thu, 31 Dec 2026 09:46:43 GMT
+- **요약:** 성남시, '2026 대한민국환경ESG공헌대상'서 탄소중립시민실천 단체상매일일보
+
+### 3. [태백시 행정국장 김용은·경제국장 정운섭·탄소중립국장 김일동 - 강원도민일보](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jSC1BQUN0X3NQX3FrSFBxQWpxZzBfbmZDNzRIWkYzbXRVLU42YkdnYjJTcHYyTHVDdWhnV3g0THFrckZDb1o1Z29kaFlzMndST3FrU0kyM21jMF8xSHRlVG1lU2FxQUU?oc=5)
+- **발행일:** Thu, 31 Dec 2026 08:50:00 GMT
+- **요약:** 태백시 행정국장 김용은·경제국장 정운섭·탄소중립국장 김일동강원도민일보
+
+### 4. [12월 4주차 해외 ESG 핫클립 - 임팩트온](https://news.google.com/rss/articles/CBMiakFVX3lxTE94RG1XTGlaenMyYlItUnlhTjBWcjQ1NHFJamRYOHZaNU5NdUJzMzFlTkxfY0NOOEZYcHFIN2pjLXk4SGwxVkREaFJEcTU3WjBWQUZ0dS1Wc0xlTmhwRk1fNTJJNGJpM1dxRVE?oc=5)
+- **발행일:** Thu, 31 Dec 2026 00:39:17 GMT
+- **요약:** 12월 4주차 해외 ESG 핫클립임팩트온
+
+### 5. [성남시 ‘2026년 대한민국 환경 ESG 공헌대상’ - 광교신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mYXMtaEtWTW1FdS1uNFR5d0xGTXNBZU4wVlZGU1lWeks4WWUzdlJwMk1Mb0ctUVdERWFwSkVla3FMcTloVFhPcUtTTDNaMU5hMjFoQ2RTOEkyVVVZV1dQcS1BLTlibklV?oc=5)
+- **발행일:** Thu, 31 Dec 2026 13:40:21 GMT
+- **요약:** 성남시 ‘2026년 대한민국 환경 ESG 공헌대상’광교신문
+
+---
+
 ## 📅 2026-12-29 ESG 및 규제 동향
 
 ### 1. [[경기 RE100의 길목, 시화호] 상. 청사진에 머문 산업, 태양광 8년째 '헛바퀴'…에너지 전환 '제자리' - 인천일보](https://news.google.com/rss/articles/CBMicEFVX3lxTE9vY2t3Q25BYkFtVEdRNlFlV1BGU2tnVzRUX3pQZHc5Q2p3bDdYeG9CTS02X1E2RDNTWU5iekNFZmZta1kwSHBkRUJfejhPc25MbzdOWGJmeU8xY19RdVFpRzhWMWp6a2RFemkyelNzc18?oc=5)
